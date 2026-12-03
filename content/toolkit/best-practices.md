@@ -2,7 +2,7 @@
 title: "Best Practices for AI in Legal Education"
 description: "Principles for responsible AI use in legal education: course policies, learning goals, student use, faculty use, verification, confidentiality, and equity."
 date: 2025-08-01
-lastmod: 2026-08-04
+lastmod: 2026-12-03
 weight: 110
 toolkit_category: "teaching"
 toolkit_group: "teaching"
@@ -15,17 +15,9 @@ This guide gives the durable principles behind the Project's teaching guidance. 
 
 The recommendations here are not Law School policy. Faculty set the rules for their own courses, and students should follow the syllabus, assignment instructions, exam rules, clinic rules, journal rules, and supervisor instructions that apply to their work.
 
-## Start with the course rule
+## Setting the course rule
 
-A course AI policy should answer the questions students actually face:
-
-1. May I use AI to study or prepare for class?
-2. May I upload course materials, slides, notes, recordings, or exams?
-3. May I use AI for brainstorming, research leads, outlining, drafting, revising, citation checks, or editing?
-4. Must I disclose AI use?
-5. Which assignment rule controls if the syllabus and assignment instructions differ?
-
-One sentence rarely does the job. Use a course-level default, then add assignment-specific instructions when the task changes. The key is to regulate the work, not the technology in the abstract.
+The [AI Syllabus Guide]({{< relref "syllabus-guide" >}}) covers this in full: the questions a course policy should answer, sample language by course type, assignment designs that make a policy credible, and why AI detection should not anchor academic-integrity work. The short version: set a course-level default, add assignment-specific rules when the task changes, and regulate the work rather than the technology in the abstract.
 
 ## Student use by task
 
@@ -39,30 +31,6 @@ AI use depends on what the student is trying to do.
 | Drafting | Use only if the course or assignment permits it. | Undisclosed AI-generated text may defeat the assignment and raise academic-integrity concerns. |
 | Revision | Ask for clarity, organization, tone, or counterargument feedback on a student-written draft. | The student remains responsible for substance and must disclose use when required. |
 | Study practice | Generate hypos, flashcards, multiple-choice questions, and oral-argument practice prompts. | Check answers against assigned materials and the professor's coverage. |
-
-## Faculty use by course type
-
-Faculty choices should track the course design.
-
-**Traditional lecture courses.** Separate AI study use from exam use. Students may benefit from AI-generated practice questions and explanations, but the exam rule should be explicit and usually belongs in the exam instructions as well as the syllabus.
-
-**Seminars with research papers.** Use staged process requirements: topic memo, source list, thesis paragraph, outline, partial draft, conference, final paper. Decide which stages permit AI and require disclosure when AI shapes the work.
-
-**Writing, clinics, and skills courses.** Tie the AI rule to the skill being assessed. If the task tests first-pass legal analysis, restrict drafting. If the task tests revision, client communication, or professional judgment, AI can become something students critique and supervise.
-
-**Mixed-assessment courses.** Use layered rules. A course may prohibit AI on quizzes, permit study use, require disclosure on practice problems, and integrate AI into one assignment.
-
-## Design choices that make the policy credible
-
-Good assignment design does more than announce a rule.
-
-- **Use process evidence.** Ask for outlines, research trails, source lists, revision memos, or short oral explanations.
-- **Make AI an object of critique.** Have students evaluate an AI answer, find hallucinated authority, improve a weak prompt, or compare AI output with a model answer.
-- **Use course-specific facts for relevance.** Tie assignments to class discussion, assigned materials, local hypotheticals, or current course themes. Specificity alone does not prevent outsourcing.
-- **Require source verification.** AI output is a lead, not authority.
-- **Use low-stakes practice.** Let students practice supervising AI before a high-stakes assessment.
-
-Do not build academic-integrity work around AI detection. Performance varies by system and context, and a detector score is not standalone proof of misconduct. Detection also does not teach students how to supervise AI responsibly.
 
 ## Accuracy, attribution, and source checking
 
