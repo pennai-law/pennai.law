@@ -2,6 +2,7 @@
 title: "Podcast Builder"
 description: "A reusable workflow for short, NPR-style multi-speaker podcast episodes as an alternative entry point into faculty-facing pre-reads and course materials."
 date: 2026-09-18
+lastmod: 2026-12-03
 draft: false
 cluster: "teaching-tools"
 weight: 60
@@ -18,7 +19,7 @@ The pattern originates in the cloned-voice podcast pipeline built for the Legal 
 
 - Build the API/automation layer that drives ElevenLabs Studio and Text-to-Dialogue from a locked script and a small voice-casting spec, without faculty needing to touch MCP or API calls directly.
 - Standardize the production inputs an episode needs: script, voice bible/episode plan, production and performance notes, casting criteria.
-- Pilot the workflow on a real episode rather than a demo: an alternative audio entry point into the pre-read for the 2026 faculty retreat's AI session.
+- Pilot the workflow on a real episode rather than a demo.
 - Generalize what works into a template other courses and programs can reuse.
 
 ## Why this matters
@@ -27,4 +28,4 @@ A well-produced pre-read still asks a lot of a reader's time before they've deci
 
 ## Status
 
-Planning. Workflow being built alongside its first real pilot: an episode accompanying the September 2026 faculty retreat's AI pre-read.
+Planning, on hold. The first planned pilot, an episode accompanying the September 2026 faculty retreat's AI pre-read, was scripted but not produced. The automation layer waits until the ElevenLabs API surface is clear enough to design against.
