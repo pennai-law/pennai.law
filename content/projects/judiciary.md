@@ -1,6 +1,6 @@
 ---
 title: "Judiciary — Teaching the Bench"
-description: "Working with the federal judiciary on the practical use of AI tools — through training, research, chambers-facing tools, and structured feedback."
+description: "Working with federal and state courts on the practical use of AI tools — through training, research, chambers-facing tools, and structured feedback."
 date: 2026-05-07
 lastmod: 2026-09-10
 draft: false
@@ -8,7 +8,6 @@ cluster: "judiciary"
 workstream: "04-judiciary"
 status: active
 pillar: ["teach"]
-github: "pennai-law/judiciary"
 artifact_url: "https://judges.pennai.law/"
 ---
 

@@ -99,10 +99,10 @@ These were originally generated through a dialogue about specific stages of a wr
 
 > **AI use statement for presentation slides submitted 3 Nov 2025**
 >
-> - **Tool & access date:** Microsoft Copilot in PowerPoint, 1 Nov 2025.
+> - **Tool & access date:** [Tool name] ([model or version, if known]), 1 Nov 2025.
 > - **Purpose:** To identify basic design and accessibility issues (over-full slides, small fonts, low-contrast text/background combinations).
 > - **Prompt (excerpt):** "Review the 12-slide deck I've uploaded. For each slide list any problems with information density, font size (<18 pt), or colour contrast below WCAG AA. Do not rewrite content; give only diagnostic comments."
-> - **Output received:** Copilot produced a slide-by-slide checklist (e.g., "Slide 4: 9 bullet points — consider splitting slide; Slide 7: contrast ratio 3.8:1 between text and background").
+> - **Output received:** The tool produced a slide-by-slide checklist (e.g., "Slide 4: 9 bullet points — consider splitting slide; Slide 7: contrast ratio 3.8:1 between text and background").
 > - **How I used the output:**
 >   - Reduced bullet points on Slides 4 and 6; increased font size on Slide 9; changed background colour on Slide 7 to meet contrast guidelines.
 >   - No AI-generated phrasing or graphics were inserted into the deck.

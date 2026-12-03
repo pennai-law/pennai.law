@@ -34,4 +34,4 @@ Faculty, students, staff, and judges all need training that engages with how AI 
 
 ## Status
 
-Active. The Legal Education microsite is shipped, and the 1L talk and guide shipped September 2026; next packages are in scoping. Cross-Penn proposal with Bhuvnesh Jain is in early conversation.
+Active. The Legal Education microsite is shipped, and the 1L talk and guide shipped September 2026; next packages are in scoping. The cross-Penn training initiative with Bhuvnesh Jain is in pilot planning: five to eight departments this fall, university-wide in spring.

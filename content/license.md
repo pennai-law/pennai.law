@@ -13,7 +13,7 @@ The Project's code repositories are licensed under the **[Apache License, Versio
 
 ## Logos and brand assets
 
-"Penn Carey Law AI Project" and the Project's heading logo and shield mark are used under the authority of the University of Pennsylvania Carey Law School. Penn Carey Law institutional marks are property of the University of Pennsylvania and are used under their visual identity guidelines.
+"Penn Carey Law AI Project" is used under the authority of the University of Pennsylvania Carey Law School. The Penn Carey Law logo and other institutional marks are property of the University of Pennsylvania and are used under its visual identity guidelines.
 
 ## Attribution example
 

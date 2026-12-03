@@ -22,9 +22,9 @@ A virtual TA should not be a general chatbot with a course label on it. It shoul
 Heron's design is the reference point:
 
 - The corpus is the course's own materials.
-- The assistant answers only when retrieved course materials support an answer.
+- Answers are grounded in retrieved course materials.
 - Answers cite the page, slide, or transcript timestamp students can check.
-- Unsupported questions are refused or labeled as outside the course materials.
+- Questions the materials cannot answer are refused or labeled as general background, outside the course materials.
 - The assistant follows the professor's framing and course rules.
 - It can be taken offline when the exam period begins.
 
