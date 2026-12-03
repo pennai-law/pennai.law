@@ -325,7 +325,7 @@ Before each major assignment:
 
 This guide aligns with the Fall 2026 teaching guidance on the [Penn Carey Law Faculty Pedagogy Resources portal](https://pedagogy.pennlawteaching.org/#teaching-ai). It draws especially on:
 
-- Kirsten K. Davis, *Guide to Syllabus and Assignment Generative AI Policies and Advice* (source publication; verify the current edition and citation before adding it to a syllabus or bibliography).
+- Kirsten K. Davis, *Guide to Syllabus and Assignment Generative AI Policies and Advice* (Stetson University College of Law, New Faculty Training, Aug. 2025) (unpublished faculty guide).
 - Korin Munsterman, *GenAI in Legal Education: A Practical Guide for Professors and Students* (CALI eLangdell Press, 2026).
 - Teaching materials shared by Professor Cathie Struve on attribution and disclosure for writing-intensive seminars.
 
