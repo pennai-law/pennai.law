@@ -2,7 +2,7 @@
 title: "Judiciary — Teaching the Bench"
 description: "Working with federal and state courts on the practical use of AI tools — through training, research, chambers-facing tools, and structured feedback."
 date: 2026-05-07
-lastmod: 2026-09-10
+lastmod: 2026-12-03
 draft: false
 cluster: "judiciary"
 workstream: "04-judiciary"
@@ -23,7 +23,7 @@ The public face of the work is the [Judicial AI Portal](https://judges.pennai.la
 
 A research partnership across multiple federal courts and the Delaware Court of Chancery, organized around shared infrastructure, structured onboarding, and a regular cadence of feedback.
 
-- **Participating courts:** E.D. Pa., D.N.J., the Third Circuit, and the Delaware Court of Chancery — 15+ chambers and Pro Se offices across the four jurisdictions.
+- **Participating courts:** E.D. Pa., D.N.J., the Third Circuit, and the Delaware Court of Chancery — 25+ chambers and Pro Se offices across the four jurisdictions.
 - **Infrastructure:** Shared workspace per chambers; orientation materials maintained across model upgrades; onboarding scripts; a formal Memorandum of Understanding.
 - **Cadence:** Monthly Zoom feedback meetings, plus one-on-one sessions with individual chambers as needs arise.
 - **Deliverables:** Orientation guide, best-practices documents distilled from clerk interviews, activity reports.
@@ -62,7 +62,7 @@ The Testbed is producing a working empirical picture of where AI helps in chambe
 
 ## Status
 
-Active and expanding. Monthly meetings with 15+ chambers continue; the orientation materials have been updated through model generations; new chambers are being onboarded. The Judicial AI Portal launched August 28, 2026, and a training curriculum built from it is in development for fall 2026.
+Active and expanding. Monthly meetings with 25+ chambers continue; the orientation materials have been updated through model generations; new chambers are being onboarded. The Judicial AI Portal launched August 28, 2026, and a training curriculum built from it is in development.
 
 ## Sensitivity
 
