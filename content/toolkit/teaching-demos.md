@@ -11,7 +11,7 @@ availability: "public"
 version: "Fall 2024 demos; revised August 2026"
 ---
 
-These examples began as prompts for a Fall 2024 faculty session. They have been recast as reusable teaching patterns for Fall 2026: class preparation, hypotheticals, practice problems, course assistants, and critique of AI output.
+These examples began as prompts for a Fall 2024 faculty session. They have been recast as reusable teaching patterns: class preparation, hypotheticals, practice problems, course assistants, and critique of AI output.
 
 Use the examples as starting points. Replace the course, readings, learning goals, and constraints with your own. For current tool access and approved platforms, use the [AI Resources Portal](https://resources.pennai.law/). For syllabus language governing student use, use the [AI Syllabus Guide]({{< relref "syllabus-guide" >}}).
 

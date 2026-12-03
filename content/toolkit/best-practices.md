@@ -1,6 +1,6 @@
 ---
 title: "Best Practices for AI in Legal Education"
-description: "Fall 2026 principles for responsible AI use in legal education: course policies, learning goals, student use, faculty use, verification, confidentiality, and equity."
+description: "Principles for responsible AI use in legal education: course policies, learning goals, student use, faculty use, verification, confidentiality, and equity."
 date: 2025-08-01
 lastmod: 2026-08-04
 weight: 110

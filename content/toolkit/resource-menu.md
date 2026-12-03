@@ -1,6 +1,6 @@
 ---
 title: "Resource Menu"
-description: "This page has been superseded by the main Toolkit landing page, now organized by Fall 2026 use case."
+description: "This page has been superseded by the main Toolkit landing page, now organized by use case."
 date: 2025-08-01
 lastmod: 2026-08-04
 weight: 50
@@ -13,6 +13,6 @@ build:
   list: never
 ---
 
-This page has been superseded by the main [Toolkit]({{< relref "/toolkit" >}}) landing page, which now organizes Project resources by Fall 2026 use case.
+This page has been superseded by the main [Toolkit]({{< relref "/toolkit" >}}) landing page, which now organizes Project resources by use case.
 
 Faculty updating syllabi should start with the [AI Syllabus Guide]({{< relref "syllabus-guide" >}}). Faculty looking for Penn-specific tool access, setup, data policy, or product-specific guidance should use the [AI Resources Portal](https://resources.pennai.law/).
