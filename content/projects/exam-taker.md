@@ -2,7 +2,7 @@
 title: "Exam Taker"
 description: "The AI Final Exam Project — can current AI pass real Penn Carey Law finals when its work is graded blind, on the curve, by the faculty who wrote the exams? Wave 1 results are in."
 date: 2026-05-09
-lastmod: 2026-06-08
+lastmod: 2026-12-03
 draft: false
 cluster: "assessment-tools"
 weight: 20
@@ -13,7 +13,7 @@ pillar: ["research", "build"]
 
 Exam Taker is the test-subject side of the Project's exam work. The pipeline puts a current AI model in the seat of a law student: it answers real Penn Carey Law finals — the same exams enrolled students sit for — and the answers go into the live grading stack to be scored blind, on the curve, by the faculty who wrote them.
 
-Wave 1 ran during the Spring 2026 exam period and is now written up as a draft paper. A frontier model sat for eleven real PCL finals from across the curriculum — tax, remedies, constitutional law, criminal law, intellectual property, legislation, national security, international law, and a seminar. Each exam was answered twice under otherwise identical conditions: once on the model's training alone, and once with the course syllabus and an outline supplied. The answers were packaged to look like ordinary student submissions, given reserved examination numbers that could not collide with any real student, and graded blind by the faculty on their own rubrics. The class curve — recomputed with the AI answers removed — is the comparator.
+Wave 1 ran during the Spring 2026 exam period and is now written up as a draft paper. A frontier model sat for eleven real PCL finals from across the curriculum — tax, remedies, constitutional law, criminal law, intellectual property, legislation, national security, international law, and a seminar. Each exam was answered twice under otherwise identical conditions: once on the model's training alone, and once with the course syllabus and an outline supplied. The answers were packaged to look like ordinary student submissions and graded blind by the faculty on their own rubrics. The class curve — recomputed with the AI answers removed — is the comparator.
 
 ## Read the work
 
@@ -27,7 +27,7 @@ Three findings organize the Wave 1 results.
 
 - **The machine is competitive at the top, not merely passing.** Across the exams returned with grades it passed every one and sat at or above the class median on every one, ranked near the top of the class on most, and on a couple of exams outscored every enrolled student. The recurring profile: strong on coverage and issue-spotting, weaker on subtle argument and the connections drawn across issues.
 - **Course materials help the multiple-choice components a great deal and the essays almost not at all.** The model's essay competence comes from its training, not from the supplied outline — so the bottom-line composite grade hides what the materials actually do. On at least one exam the materials helped the multiple-choice score and *hurt* the essay, nearly canceling in the average.
-- **Faculty can sometimes tell — but mostly for reasons that won't last.** Most early detections rode on formatting artifacts — spacing, font, the reserved ID numbers — rather than the writing, and those are build-script bugs, fixable before the next wave. What survives the fix is harder to engineer away: the two independent answers to a single exam often read as though one hand wrote both, and the prose carries a thoroughness and polish that time-pressured student work does not.
+- **Faculty can sometimes tell — but mostly for reasons that won't last.** Most early detections rode on formatting artifacts rather than the writing, and those are fixable before the next wave. What survives the fix is harder to engineer away: the two independent answers to a single exam often read as though one hand wrote both, and the prose carries a thoroughness and polish that time-pressured student work does not.
 
 ## Why it matters
 
@@ -39,8 +39,8 @@ A short companion essay, *Behind the Paper: AI-Assisted Research* (draft), refle
 
 ## What's next
 
-Wave 2 (Fall 2026) is designed to close the leaks Wave 1 exposed: it fixes the formatting tells, adds models and repeated runs per exam, standardizes the course materials across exams, and turns detection into a measured task. It also widens faculty participation and sharpens the survey instrument that asks graders what surprised them.
+Wave 2 (Fall 2026) builds on Wave 1: it adds models and repeated runs per exam, standardizes the course materials across exams, and widens faculty participation.
 
 ## Status
 
-Active. Wave 1 is complete and written up; Wave 2 design and faculty outreach are underway. Shares the underlying pipeline with the Exam Grader project.
+Active. Wave 1 is complete and written up; Wave 2 is running this fall under Penn IRB approval. Shares the underlying pipeline with the Exam Grader project.
