@@ -47,13 +47,6 @@ disableKinds = ["taxonomy", "term"]
     url = "/toolkit/"
     weight = 20
   [[menus.main]]
-    name = "Newsletter"
-    url = "#"
-    weight = 30
-    [menus.main.params]
-      external = true
-      placeholder = true
-  [[menus.main]]
     name = "Events"
     url = "/events/"
     weight = 40

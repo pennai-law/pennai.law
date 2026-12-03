@@ -2,7 +2,7 @@
 title: "1L Guidance on AI Use"
 description: "Written for incoming 1Ls. How LLMs work, their strengths and weaknesses, the human-AI-human workflow, course rules, confidentiality, and prompting tips."
 date: 2025-09-01
-lastmod: 2026-09-13
+lastmod: 2026-12-03
 weight: 10
 toolkit_category: "audience"
 toolkit_group: "student"
@@ -97,6 +97,10 @@ Good prompts give context and limits:
 Example:
 
 > I am a 1L studying Contracts. I have already read the assigned case and written the rule in my own words. Ask me three questions that test whether I understand expectation damages. After each answer, tell me what I missed and what part of my notes I should review. Do not give me a full model answer unless I ask.
+
+## When the chat goes off the rails
+
+If a long chat starts ignoring instructions, drifting from the course materials, or giving overconfident answers, start a new chat. Shorter, focused conversations are often better for studying.
 
 ## The big takeaway
 
