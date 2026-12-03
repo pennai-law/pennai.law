@@ -6,6 +6,9 @@ enableEmoji = false
 pluralizeListTitles = false
 summaryLength = 30
 timeZone = 'America/New_York'
+# Front matter uses pillar/status/workstream/audience as plain params, not taxonomies;
+# disabling taxonomy pages stops Hugo emitting empty /pillars/, /statuses/, etc.
+disableKinds = ["taxonomy", "term"]
 
 [params]
   description = "The Penn Carey Law AI Project researches how AI is changing legal practice, legal education, and the law itself; builds the tools that put those findings to work; and teaches lawyers, law students, judges, and the profession how to use AI well."
@@ -20,11 +23,6 @@ timeZone = 'America/New_York'
   newsletterURL = "#"  # placeholder until Substack URL exists
   githubOrgURL = "https://github.com/pennai-law"
 
-[taxonomies]
-  pillar = "pillars"
-  audience = "audiences"
-  workstream = "workstreams"
-  status = "statuses"
 
 [outputs]
   home = ["HTML", "RSS"]

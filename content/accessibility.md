@@ -26,7 +26,7 @@ Automated scanning (axe) currently finds zero violations across the site. Automa
 
 ## Known limitations
 
-- **PDF and Word attachments** — some legacy documents linked from the site may not be fully accessible. We are migrating these to native web pages as we update them. If you encounter a document you cannot use, contact us using the form below and we will provide an accessible alternative.
+- **PDF and Word attachments** — some legacy documents linked from the site may not be fully accessible. We are migrating these to native web pages as we update them. If you encounter a document you cannot use, email us (see below) and we will provide an accessible alternative.
 - **Embedded video and audio** — recordings of past events may not have captions or transcripts. Captions and transcripts are added when we host new recordings; older content is being remediated as resources allow.
 - **Third-party tools** — some pages embed search functionality (Pagefind) and external content (GitHub repositories, vendor documentation). We choose tools that meet WCAG 2.1 AA where possible, but third-party content may not meet our standard.
 
@@ -36,7 +36,6 @@ If you encounter content on this site that is not accessible to you, please cont
 
 - **Project contact:** Polk Wagner, [pwagner@law.upenn.edu](mailto:pwagner@law.upenn.edu)
 - **Penn-wide reporting:** [Report an accessibility issue](https://accessibility.web-resources.upenn.edu/get-help) through Penn's Office of Information Systems & Computing.
-- **Office of Affirmative Action and Equal Opportunity Programs:** [oae.upenn.edu](https://www.oae.upenn.edu/) — for formal disability-related concerns at Penn.
 
 When you report a barrier, please include:
 

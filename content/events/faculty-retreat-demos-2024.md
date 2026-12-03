@@ -11,4 +11,4 @@ audience: ["faculty"]
 
 Live AI demonstrations for Penn Carey Law faculty during the Fall 2024 Faculty Retreat — image generation, class scripting, hypothetical creation, Virtual TA setup, and AI essay grading.
 
-The retreat materials seeded several of the Toolkit's faculty-facing resources, including *Teaching with Generative AI — Demos* and the early *Faculty Guide to AI Tools*.
+The retreat materials seeded several of the Toolkit's faculty-facing resources, including *Teaching Examples and AI Demos* and the early *Faculty Guide to AI Tools*.

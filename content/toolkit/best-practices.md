@@ -52,13 +52,13 @@ Faculty choices should track the course design.
 
 **Mixed-assessment courses.** Use layered rules. A course may prohibit AI on quizzes, permit study use, require disclosure on practice problems, and integrate AI into one assignment.
 
-## Design choices that reduce misuse
+## Design choices that make the policy credible
 
 Good assignment design does more than announce a rule.
 
 - **Use process evidence.** Ask for outlines, research trails, source lists, revision memos, or short oral explanations.
 - **Make AI an object of critique.** Have students evaluate an AI answer, find hallucinated authority, improve a weak prompt, or compare AI output with a model answer.
-- **Use course-specific facts.** Tie assignments to class discussion, assigned materials, local hypotheticals, or current course themes.
+- **Use course-specific facts for relevance.** Tie assignments to class discussion, assigned materials, local hypotheticals, or current course themes. Specificity alone does not prevent outsourcing.
 - **Require source verification.** AI output is a lead, not authority.
 - **Use low-stakes practice.** Let students practice supervising AI before a high-stakes assessment.
 

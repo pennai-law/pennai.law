@@ -24,9 +24,9 @@ This document is not official Law School policy and does not authorize AI use. F
 - [Research, writing, or skills assignments](#writing-skills)
 - [Courses with multiple assessment types](#mixed-assessments)
 - [Permitted-uses table](#permitted-uses-table)
+- [Complete assignment packages](#complete-assignment-packages)
 - [Disclosure language](#disclosure-language)
 - [Design options](#design-options)
-- [Complete assignment packages](#complete-assignment-packages)
 
 ## The short version
 
@@ -187,19 +187,6 @@ Example integrated assignments:
 - Ask students to prompt an AI tool for a client letter, then revise it for accuracy, tone, and professional judgment.
 - Have students build a research trail showing which AI-generated leads were useful, which were false, and which required human source checking.
 
-<a id="complete-assignment-packages"></a>
-
-## Complete assignment packages
-
-The short examples above establish policy direction. For a ready-to-adapt sequence, student instructions, disclosure, deliverables, rubric, class-size variants, accessibility guidance, and evidence limitations, use the package that matches the capability you want to observe:
-
-- [Independent First Pass + AI-Supported Revision]({{< relref "assignment-first-pass-revision" >}}) — preserve evidence of independent analysis, then assess selective revision judgment.
-- [Audit and Correct AI Legal Work]({{< relref "assignment-ai-critique" >}}) — assess verification, diagnosis, correction, and professional judgment.
-- [Staged Research or Writing Project]({{< relref "assignment-staged-project" >}}) — use meaningful checkpoints and stage-specific AI rules for substantial work.
-- [AI-Permitted Work + Complementary Evidence]({{< relref "assignment-open-ai-explanation" >}}) — assess assisted performance and, only when necessary, personal explanation or application through different evidence.
-
-These are design patterns, not mandatory policies. Select the least burdensome structure that supports the inference you need to make about learning.
-
 <a id="mixed-assessments"></a>
 <a id="2-course-with-written-assignments--limited-ai-use"></a>
 
@@ -225,6 +212,19 @@ You can make the layered rule easier to read with a permitted-uses table:
 | Final exam | Prohibited unless exam instructions permit | The exam instructions control. |
 
 Davis's menu approach works especially well here. The point is not to anticipate every tool. The point is to name the recurring activities students actually ask about.
+
+<a id="complete-assignment-packages"></a>
+
+## Complete assignment packages
+
+The short examples above establish policy direction. For a ready-to-adapt sequence, student instructions, disclosure, deliverables, rubric, class-size variants, accessibility guidance, and evidence limitations, use the package that matches the capability you want to observe:
+
+- [Independent First Pass + AI-Supported Revision]({{< relref "assignment-first-pass-revision" >}}) — preserve evidence of independent analysis, then assess selective revision judgment.
+- [Audit and Correct AI Legal Work]({{< relref "assignment-ai-critique" >}}) — assess verification, diagnosis, correction, and professional judgment.
+- [Staged Research or Writing Project]({{< relref "assignment-staged-project" >}}) — use meaningful checkpoints and stage-specific AI rules for substantial work.
+- [AI-Permitted Work + Complementary Evidence]({{< relref "assignment-open-ai-explanation" >}}) — assess assisted performance and, only when necessary, personal explanation or application through different evidence.
+
+These are design patterns, not mandatory policies. Select the least burdensome structure that supports the inference you need to make about learning.
 
 <a id="disclosure-language"></a>
 
@@ -323,7 +323,7 @@ Before each major assignment:
 
 ## Sources and related Project materials
 
-This guide aligns with the Fall 2026 teaching guidance on the Penn Carey Law Faculty Pedagogy Resources portal. It draws especially on:
+This guide aligns with the Fall 2026 teaching guidance on the [Penn Carey Law Faculty Pedagogy Resources portal](https://pedagogy.pennlawteaching.org/#teaching-ai). It draws especially on:
 
 - Kirsten K. Davis, *Guide to Syllabus and Assignment Generative AI Policies and Advice* (source publication; verify the current edition and citation before adding it to a syllabus or bibliography).
 - Korin Munsterman, *GenAI in Legal Education: A Practical Guide for Professors and Students* (CALI eLangdell Press, 2026).

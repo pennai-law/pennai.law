@@ -18,7 +18,7 @@ The point is to get the editorial pass focused on *selecting* and *writing*, not
 
 - Run the collection pipeline: scrape, watch, and tag candidate items across the month from a curated source list — model releases, court incidents, regulatory developments, classroom experiments, tool reviews.
 - Build the editorial workflow: triage interface, drafting templates, fact-check pass, ready-to-publish hand-off.
-- Stand up the Substack and migrate the back catalog. Archive on this site stays as the canonical record.
+- Stand up the Substack and migrate the back catalog.
 
 ## Why this matters
 

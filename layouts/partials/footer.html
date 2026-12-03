@@ -25,7 +25,7 @@
     </ul></div>
   </div>
   <p class="colofon">
-    <span>&copy; 2026 The Trustees of the University of Pennsylvania &middot; {{ site.Params.brandFormalName }} &middot; pennai.law</span>
+    <span>&copy; {{ now.Year }} The Trustees of the University of Pennsylvania &middot; {{ site.Params.brandFormalName }} &middot; pennai.law</span>
     {{- /* .Lastmod is per-page and defaults to the zero Go time (Jan 1, 0001) on any
           page without a `date`/`lastmod` front-matter field. Fall back to site.Lastmod
           (the max Lastmod across all regular pages) so the stamp is never a zero date. */ -}}
