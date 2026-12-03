@@ -1,6 +1,6 @@
 ---
 title: "Pincite"
-description: "A Bluebook-style citation builder that runs in the browser: cases, statutes, secondary sources, and more, with short forms, signals, and searchable abbreviation tables. Built by Jonathan Lerner ’27."
+description: "A Bluebook-style citation builder that runs in the browser: cases, statutes, secondary sources, and more, with short forms, signals, and automatic abbreviations. Built by Jonathan Lerner ’27."
 date: 2026-12-02
 weight: 230
 toolkit_category: "core"
