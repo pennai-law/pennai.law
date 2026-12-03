@@ -2,7 +2,7 @@
 title: "Exam Grader"
 description: "Calibration-based AI grading for law-school essay exams — deployed against Polk's Spring 2026 IP class."
 date: 2026-05-09
-lastmod: 2026-06-08
+lastmod: 2026-12-03
 draft: false
 cluster: "assessment-tools"
 weight: 10
@@ -13,13 +13,13 @@ pillar: ["build", "research"]
 
 Exam Grader is the Project's calibration-based grading tool for law-school essay exams. The model doesn't grade in a vacuum — it grades against a calibration set the faculty member has already scored, learning the rubric from worked examples before scoring the rest of the stack.
 
-The first real deployment is the Spring 2026 Intellectual Property final exam at Penn Carey Law.
+The first real deployment was the Spring 2026 Intellectual Property final exam at Penn Carey Law.
 
 ## What we're doing
 
 - Build the calibration pipeline: ingest the rubric, the model answer, and the faculty-graded calibration set; learn the scoring pattern; apply it to the rest of the exams.
 - Surface the model's reasoning per essay — not just a score, but the rubric points it credited and the rationale.
-- Run paired grading on the Spring 2026 IP final: AI scores in parallel with the faculty grader, with the differences flagged for review.
+- Paired grading on the Spring 2026 IP final: AI scored in parallel with the faculty grader, with the differences flagged for review.
 - Track agreement, surface the cases where AI and human disagree, and feed those back into the calibration design.
 
 ## Why this matters
@@ -28,4 +28,4 @@ Law-school exam grading is the highest-friction step in the teaching cycle and t
 
 ## Status
 
-Active build. Shares the underlying pipeline with the Exam Taker project. The first deployment is the Spring 2026 IP final at Penn Carey Law; results feed Wave 2 of the AI Final Exam Project.
+Active build. Shares the underlying pipeline with the Exam Taker project. First deployed on the Spring 2026 IP final at Penn Carey Law; the next step is writing up the v1 architecture and results.

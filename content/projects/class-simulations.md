@@ -2,7 +2,7 @@
 title: "Class Simulations"
 description: "AI-driven simulations built around the actual class problems law students work through each week — starting with patent law."
 date: 2026-05-08
-lastmod: 2026-05-09
+lastmod: 2026-12-03
 draft: false
 cluster: "teaching-tools"
 weight: 50
@@ -28,4 +28,4 @@ Class problems are where doctrine becomes operational. A simulation that engages
 
 ## Status
 
-Scoped for summer 2026. The patent class is the first deployment target; build deferred until after the assessment-tools and core teaching-tools projects have momentum.
+Research-first. A literature review on active learning and immersive simulation comes before any build; the patent class is the planned test bed.
