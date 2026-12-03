@@ -1,6 +1,6 @@
 ---
 title: "AI Syllabus Guide"
-description: "Fall 2026 syllabus language for teaching in an age of AI, organized by course type, assignment design, disclosure, and assessment choices."
+description: "Syllabus language for teaching in an age of AI, organized by course type, assignment design, disclosure, and assessment choices."
 date: 2025-08-01
 lastmod: 2026-08-06
 weight: 10
@@ -323,7 +323,7 @@ Before each major assignment:
 
 ## Sources and related Project materials
 
-This guide aligns with the Fall 2026 teaching guidance on the [Penn Carey Law Faculty Pedagogy Resources portal](https://pedagogy.pennlawteaching.org/#teaching-ai). It draws especially on:
+This guide aligns with the teaching guidance on the [Penn Carey Law Faculty Pedagogy Resources portal](https://pedagogy.pennlawteaching.org/#teaching-ai). It draws especially on:
 
 - Kirsten K. Davis, *Guide to Syllabus and Assignment Generative AI Policies and Advice* (Stetson University College of Law, New Faculty Training, Aug. 2025) (unpublished faculty guide).
 - Korin Munsterman, *GenAI in Legal Education: A Practical Guide for Professors and Students* (CALI eLangdell Press, 2026).
