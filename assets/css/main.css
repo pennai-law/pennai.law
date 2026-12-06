@@ -472,3 +472,7 @@ body.search-open { overflow: hidden; }
 #search .pagefind-ui__result-link:hover {
   color: var(--red);
 }
+
+/* News: the date is the row's key, so keep it visible on phones (events hide it). */
+.row-news .row-tags a { border-bottom: 0; }
+@media (max-width: 760px) { .row-news .row-num { display: block; grid-column: 1 / -1; } }

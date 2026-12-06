@@ -14,6 +14,11 @@ name = "Judiciary"
 lead = "The Project's research partnership with federal courts and the Delaware Court of Chancery."
 
 [[cluster]]
+slug = "practice"
+name = "Practice Tools"
+lead = "Tools for the documents lawyers, clerks, and judges work with every day: briefs, records, and citations."
+
+[[cluster]]
 slug = "training"
 name = "Training"
 lead = "Training materials for legal-education audiences — and the cross-Penn version of the same package."
