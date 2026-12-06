@@ -22,7 +22,7 @@ This site targets **WCAG 2.2, Level AA conformance**, the standard Penn applies 
 - **Reduced motion** — animations and transitions are suppressed for users who set `prefers-reduced-motion` at the OS level.
 - **Plain language** — Toolkit and project pages are written for direct, scannable reading.
 
-Automated scanning (axe) currently finds zero violations across the site. Automated tools catch a meaningful share of issues but not all of them — the manual verification above is what closes that gap, and it's still open.
+Automated scanning (axe) currently finds zero violations across the site's pages. On the two embedded slide decks it flags the slide counter, which sits on a textured background the scanner can't measure; the counter's measured contrast is 9.9:1. Automated tools catch a meaningful share of issues but not all of them — the manual verification above is what closes that gap, and it's still open.
 
 ## Known limitations
 
@@ -35,7 +35,7 @@ Automated scanning (axe) currently finds zero violations across the site. Automa
 If you encounter content on this site that is not accessible to you, please contact us. We will work to address the issue and, when possible, provide an accessible alternative within five business days.
 
 - **Project contact:** Polk Wagner, [pwagner@law.upenn.edu](mailto:pwagner@law.upenn.edu)
-- **Penn-wide reporting:** [Report an accessibility issue](https://accessibility.web-resources.upenn.edu/get-help) through Penn's Office of Information Systems & Computing.
+- **Penn-wide reporting:** [Report an accessibility issue](https://accessibility.web-resources.upenn.edu/get-help) through Penn's Accessibility Team.
 
 When you report a barrier, please include:
 

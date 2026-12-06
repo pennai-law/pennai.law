@@ -25,7 +25,7 @@ Do not upload student work, grading materials, class recordings, exam questions,
 
 Use image generation only when the image advances the teaching goal. Give the model the doctrinal point, visual setting, and constraints.
 
-> These readings are for a class session in Intellectual Property at Penn Carey Law. Create a photo-realistic image that illustrates the factual setting of the *Texaco* fair-use dispute: a science laboratory with journal volumes on shelves and lab tables, and a researcher copying an article for colleagues. Do not include logos, real people, or legible copyrighted text.
+> These readings are for a class session in Intellectual Property at Penn Carey Law. Create a photo-realistic image that illustrates the factual setting of the *Texaco* fair-use dispute: a science laboratory with journal volumes on shelves and lab tables, and a researcher photocopying journal articles to keep in his own files. Do not include logos, real people, or legible copyrighted text.
 
 ### Script or outline a class
 

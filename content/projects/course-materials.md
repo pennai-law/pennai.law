@@ -9,7 +9,6 @@ weight: 10
 workstream: "03-teaching-tools/course-materials"
 status: active
 pillar: ["build", "teach"]
-github: "pennai-law/course-materials"
 ---
 
 Course Materials is the extraction primitive that sits underneath the rest of the Teaching Tools cluster. The job is narrow and load-bearing: take the messy artifacts of a real course — PDFs, slide decks, casebook excerpts, syllabi, lecture transcripts — and turn them into clean, structured text that other tools can consume reliably.
@@ -28,4 +27,4 @@ Every other Teaching Tool either works or fails on the quality of its input. Hal
 
 ## Status
 
-Active. The CLI is in production use across Polk's own teaching workflow and across other Project skills. Next work: harden the casebook-extraction path against scanned-page edge cases and document the output schema so our other projects can integrate against a stable contract.
+Active. The CLI is in production use across Polk Wagner's own teaching workflow and across other Project skills. Next work: harden the casebook-extraction path against scanned-page edge cases and document the output schema so our other projects can integrate against a stable contract.
