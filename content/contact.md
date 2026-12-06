@@ -1,4 +1,5 @@
 ---
+aliases: ["/join/"]
 title: "Contact"
 description: "How to reach the Project."
 ---
