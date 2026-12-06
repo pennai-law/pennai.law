@@ -492,3 +492,7 @@ body.search-open { overflow: hidden; }
 @media (max-width: 760px) {
   .prose table { display: block; max-width: 100%; overflow-x: auto; }
 }
+
+/* Project rows: a small line icon (Lucide) in the index column instead of a numeral. */
+.row-icon { color: var(--navy); line-height: 0; align-self: start; margin-top: 1px; }
+.row-icon .icon { display: block; width: 20px; height: 20px; }

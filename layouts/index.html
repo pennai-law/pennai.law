@@ -42,7 +42,8 @@
         "url" $p.RelPermalink
         "desc" $p.Description
         "tags" $p.Params.pillar
-        "status" $p.Params.status) }}
+        "status" $p.Params.status
+        "icon" $p.Params.icon) }}
   {{ end }}
 
   {{ $events := (where site.RegularPages "Section" "events").ByDate.Reverse }}

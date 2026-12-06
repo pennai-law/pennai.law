@@ -1,0 +1,10 @@
+{{- /* Inline a Lucide icon from assets/icons by name. Decorative: the row title carries the meaning. */ -}}
+{{- with resources.Get (printf "icons/%s.svg" .) -}}
+{{- $svg := replaceRE `<!--.*?-->\s*` "" .Content -}}
+{{- $svg = replaceRE `class="[^"]*"` `class="icon" aria-hidden="true" focusable="false"` $svg -}}
+{{- $svg = replaceRE `width="24"\s+height="24"` `width="20" height="20"` $svg -}}
+{{- $svg = replaceRE `stroke-width="2"` `stroke-width="1.5"` $svg -}}
+{{- $svg | safeHTML -}}
+{{- else -}}
+{{- errorf "icon.html: no icon named %q in assets/icons" . -}}
+{{- end -}}

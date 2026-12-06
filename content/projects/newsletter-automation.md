@@ -8,6 +8,7 @@ cluster: "newsletter"
 workstream: "05-newsletter"
 status: active
 pillar: ["build", "teach"]
+icon: "newspaper"
 ---
 
 Newsletter Automation is the build side of the Project's monthly AI Updates newsletter. The newsletter itself has gone out monthly to the Penn Carey Law community since February 2025; this project is the pipeline that produces it and the work of giving it a public home — automated collection of candidate items through the month, an editorial workflow that surfaces what's worth including, and Substack as the distribution layer. Until that public archive ships, past issues aren't yet browsable on this site.
