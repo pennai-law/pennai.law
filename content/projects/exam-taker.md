@@ -39,7 +39,7 @@ A short companion essay, *Behind the Paper: AI-Assisted Research* (draft), refle
 
 ## What's next
 
-Wave 2 (Fall 2026) builds on Wave 1: it adds models and repeated runs per exam, standardizes the course materials across exams, and widens faculty participation.
+Wave 2 (Fall 2026) widens faculty participation.
 
 ## Status
 
