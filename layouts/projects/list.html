@@ -24,19 +24,16 @@
   <p class="filter-empty" aria-live="polite" hidden>No projects match this filter.</p>
 
   {{ $pages := .Pages }}
-  {{ $n := 0 }}
   {{ range hugo.Data.clusters.cluster }}
     {{ $cluster := . }}
     {{ $items := (where $pages "Params.cluster" .slug).ByWeight }}
     {{ if $items }}
     <section class="cluster" data-cluster="{{ .slug }}">
-      <div class="cluster-h"><h2>{{ .name }}</h2><span>{{ printf "%02d" (len $items) }}</span></div>
+      <div class="cluster-h"><h2>{{ .name }}</h2></div>
       <p class="cdesc">{{ .lead }}</p>
       {{ range $items }}
-        {{ $n = add $n 1 }}
         <div class="row-holder" data-pillars="{{ delimit (.Params.pillar | default slice) " " }}" data-status="{{ .Params.status }}">
           {{ partial "row.html" (dict
-              "num" (printf "%03d" $n)
               "title" .Title
               "url" .RelPermalink
               "desc" .Description

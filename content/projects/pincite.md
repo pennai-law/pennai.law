@@ -10,6 +10,7 @@ status: active
 pillar: ["build"]
 artifact_url: "https://pincite.pennai.law/"
 icon: "quote"
+home: 1
 ---
 
 Pincite builds Bluebook-style citations in the browser. Pick a source type (a case, statute, secondary source, and more), fill in the fields or paste a whole citation copied from Westlaw, Lexis, or a brief, and it produces the full citation and its short form, with the abbreviations applied. It handles brief-and-memo and law-review-footnote styles, italics or underlining, and helps choose a signal. There's nothing to install.

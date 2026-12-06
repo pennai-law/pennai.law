@@ -23,7 +23,7 @@
   {{ range $i, $slug := site.Params.pillars }}
     {{ with site.GetPage (printf "/%s" $slug) }}
     <div class="cell">
-      <p class="num">{{ printf "%02d" (add $i 1) }}</p>
+      <div class="pillar-icon">{{ with .Params.icon }}{{ partial "icon.html" . }}{{ end }}</div>
       <h2>{{ .Title }}</h2>
       <p>{{ .Description }}</p>
       <a href="{{ .RelPermalink }}">{{ .Title }} →</a>
@@ -33,11 +33,11 @@
 </section>
 
 <div class="wrapx">
-  {{ $projects := (where site.RegularPages "Section" "projects").ByWeight }}
-  <div class="section-h"><h2>Selected work</h2><a href="/projects/">All projects →</a></div>
-  {{ range $i, $p := first 5 $projects }}
+  {{/* Recent work: projects with a `home` number in front matter, in that order. */}}
+  {{ $projects := sort (where (where site.RegularPages "Section" "projects") "Params.home" "ge" 1) "Params.home" }}
+  <div class="section-h"><h2>Recent work</h2><a href="/projects/">All projects →</a></div>
+  {{ range $p := $projects }}
     {{ partial "row.html" (dict
-        "num" (printf "%03d" (add $i 1))
         "title" $p.Title
         "url" $p.RelPermalink
         "desc" $p.Description

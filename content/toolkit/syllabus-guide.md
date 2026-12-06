@@ -9,6 +9,7 @@ toolkit_group: "start"
 audience: ["faculty"]
 availability: "public"
 version: "August 2025; revised August 2026"
+icon: "notebook-pen"
 ---
 
 Drop-in syllabus and assignment language for faculty teaching in an age of AI. This guide is organized around the decisions faculty actually have to make: what kind of course you are teaching, what work you are assessing, what AI uses you want to permit or prohibit, and what students must disclose.

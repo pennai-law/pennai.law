@@ -9,6 +9,7 @@ toolkit_group: "methods"
 audience: ["faculty", "student"]
 availability: "public"
 version: "August 2023; revised August 2026"
+icon: "text-cursor-input"
 ---
 
 Prompting is the practice of giving an AI system the context, role, task, format, examples, and constraints it needs to produce useful output. The details of particular tools change; the basic prompting habits below remain useful across general-purpose AI assistants and legal-specific tools.

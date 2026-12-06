@@ -9,6 +9,7 @@ toolkit_group: "methods"
 audience: ["faculty", "student"]
 availability: "public"
 version: "July 2025; revised August 2026"
+icon: "wrench"
 ---
 
 This guide helps faculty and students evaluate legal AI by task, evidence base, and verification obligation. It is not an access guide, product catalogue, or endorsement list. For current Penn Carey Law access, account setup, and product-specific guidance, use the [AI Resources Portal](https://resources.pennai.law/).

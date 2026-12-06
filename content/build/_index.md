@@ -2,6 +2,7 @@
 title: "Build"
 description: "Tools that put research into practice — software, platforms, and pipelines."
 layout: "pillar"
+icon: "hammer"
 ---
 
 The Project's *build* pillar produces working software: virtual TAs, exam-creation tools, AI-grading pipelines, judicial chambers tools, course-material repositories, simulation environments. Default is open source.

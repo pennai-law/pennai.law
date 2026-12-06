@@ -11,6 +11,7 @@ version: "September 2024; superseded August 2026"
 build:
   render: always
   list: never
+icon: "book-user"
 ---
 
 Current faculty guidance for AI tool access, account setup, privacy settings, data handling, and product-specific use now lives in the [AI Resources Portal](https://resources.pennai.law/).

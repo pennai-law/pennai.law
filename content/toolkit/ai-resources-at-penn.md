@@ -11,6 +11,7 @@ version: "February 2026; superseded August 2026"
 build:
   render: always
   list: never
+icon: "landmark"
 ---
 
 Penn-specific AI access, setup, and data-handling guidance now lives in the [AI Resources Portal](https://resources.pennai.law/).

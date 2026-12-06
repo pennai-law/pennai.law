@@ -7,7 +7,6 @@
     {{ with .Content }}<div class="prose page-header-prose">{{ . }}</div>{{ end }}
   </header>
 
-  {{ $n := 0 }}
   {{ $groups := slice
     (dict "name" "Start here" "key" "start")
     (dict "name" "Teaching and course design" "key" "teaching")
@@ -18,12 +17,11 @@
     {{ $items := where $.Pages "Params.toolkit_group" $group.key }}
     {{ if $items }}
     <section class="cluster">
-      <div class="cluster-h"><h2>{{ $group.name }}</h2><span>{{ printf "%02d" (len $items) }}</span></div>
+      <div class="cluster-h"><h2>{{ $group.name }}</h2></div>
       {{ range $items.ByWeight }}
-        {{ $n = add $n 1 }}
         {{ $url := .Params.external_url | default .RelPermalink }}
         <div class="row">
-          <span class="row-num">{{ printf "%03d" $n }}</span>
+          <span class="row-num row-icon">{{ with .Params.icon }}{{ partial "icon.html" . }}{{ end }}</span>
           <h3 class="row-h"><a class="row-title" href="{{ $url }}"{{ if .Params.external_url }} target="_blank" rel="noopener"{{ end }}>{{ .Title }}{{ if .Params.external_url }}<span aria-hidden="true"> ↗</span><span class="sr-only"> (opens in new tab)</span>{{ end }}</a></h3>
           <span class="row-desc">{{ .Description }}</span>
           <span class="row-tags">{{ range .Params.audience }}<b>{{ . }}</b>{{ end }}</span>

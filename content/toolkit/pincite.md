@@ -12,4 +12,5 @@ external_url: "https://pincite.pennai.law/"
 build:
   render: never
   list: always
+icon: "quote"
 ---
