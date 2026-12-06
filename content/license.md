@@ -9,7 +9,7 @@ The text and design of this website are licensed under the **[Creative Commons A
 
 ## Code
 
-The Project's code repositories are licensed under the **[Apache License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0)**. Use, modify, and redistribute as the license permits.
+The Project's code repositories are licensed under the **[Apache License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0)**. Use, modify, and redistribute as the license permits. Tools the Project hosts for others, such as Pincite, carry their authors' own terms.
 
 ## Logos and brand assets
 

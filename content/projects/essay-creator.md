@@ -8,7 +8,6 @@ weight: 30
 workstream: "02-assessment-tools/essay-creator"
 status: active
 pillar: ["build", "teach"]
-github: "pennai-law/exam-tools"
 ---
 
 Essay Creator is the Project's productized version of the `law-essay-generator` skill: a faculty-facing tool for drafting law-school essay exam questions — issue spotters and fact-pattern questions — that meet assessment-science quality standards out of the box.

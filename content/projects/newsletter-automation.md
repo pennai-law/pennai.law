@@ -26,4 +26,4 @@ The newsletter is the Project's most public, regular touch point with the legal-
 
 ## Status
 
-Active. The newsletter itself is already monthly; the public archive and Substack migration are in progress — that's why the site's Newsletter link is still marked "coming soon." Collection pipeline being formalized.
+Active. The newsletter itself goes out monthly; a public archive is planned. Collection pipeline being formalized.
