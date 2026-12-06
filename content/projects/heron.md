@@ -2,7 +2,7 @@
 title: "Heron — A Course-Bounded Virtual TA"
 description: "A virtual teaching-assistant chatbot bound to one course's materials: it answers students in Slack from the assigned readings, with citations. Plus the argument that faculty should consider building these to govern the AI students already use. Spring 2026 results and a draft paper."
 date: 2026-05-07
-lastmod: 2026-06-13
+lastmod: 2026-12-06
 draft: false
 cluster: "teaching-tools"
 weight: 40
@@ -54,4 +54,4 @@ The code is open source and built to be forked: **[github.com/pennai-law/heron](
 
 ## Status
 
-Active. Deployed in a Spring 2026 Intellectual Property course and written up as an early draft paper. The implementation is one example, built one way; a Project-owned, course-general v2 — generalizing the architecture across courses — is the next major build.
+Active. Deployed in a Spring 2026 Intellectual Property course and written up as an early draft paper. A second instance is running in Prof. Tom Baker's Fall 2026 Torts course. v2, now in development, removes the need for a course Slack workspace so other faculty can adopt it.
