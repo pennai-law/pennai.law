@@ -1,7 +1,11 @@
-{{- /* Indexed row. Params: num, title, url, desc, tags ([]string), status (active|planning|shipped) */ -}}
+{{- /* Indexed row. Params: num, title, url, desc, tags ([]string), status (active|planning|shipped), icon (optional: a file name in assets/icons, shown instead of num) */ -}}
 {{- $statusLabel := dict "active" "Active" "planning" "Planning" "shipped" "Shipped" -}}
 <div class="row">
-  <span class="row-num">{{ .num }}</span>
+  {{- with .icon }}
+  <span class="row-num row-icon">{{ partial "icon.html" . }}</span>
+  {{- else }}
+  <span class="row-num">{{ $.num }}</span>
+  {{- end }}
   <h3 class="row-h"><a class="row-title" href="{{ .url }}">{{ .title }}</a></h3>
   <span class="row-desc">{{ .desc }}</span>
   <span class="row-tags">

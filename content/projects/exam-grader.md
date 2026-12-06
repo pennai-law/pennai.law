@@ -9,6 +9,7 @@ weight: 10
 workstream: "02-assessment-tools/exam-grader"
 status: active
 pillar: ["build", "research"]
+icon: "clipboard-check"
 ---
 
 Exam Grader is the Project's tool for grading law-school essay exams. It doesn't grade against a model answer: students can take different defensible positions, and the tool scores the quality of the reasoning. It learns the standard from essays the faculty member has already graded, then scores the rest against a fixed rubric and explains each score.

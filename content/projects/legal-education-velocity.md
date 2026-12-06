@@ -9,6 +9,7 @@ workstream: "07-artifacts/legal-education-velocity"
 status: shipped
 pillar: ["teach"]
 artifact_url: "https://polkwagner.com/legal-education"
+icon: "gauge"
 ---
 
 Legal Education at Model Velocity is a shipped artifact — a four-module microsite on what AI's pace of change means for legal education, paired with a cloned-voice narration, a 45-minute NotebookLM audio overview, and a set of 14 PDFs: a course guide, short summaries of the readings, and the source documents behind them.

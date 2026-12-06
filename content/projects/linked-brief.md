@@ -8,6 +8,7 @@ cluster: "practice"
 weight: 70
 status: active
 pillar: ["build"]
+icon: "link"
 ---
 
 Linked Brief takes the briefs in an appeal and the record they cite (the joint appendix, the cited cases, statutes, and patents) and builds a single PDF in which the citations work as links. Click a cite and the source opens at the cited page. Each cited page carries a "Cited at" strip that links back to every place in the briefs that relies on it, so a reader can work outward from the record as easily as inward from the brief.

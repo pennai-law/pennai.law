@@ -9,6 +9,7 @@ workstream: "04-judiciary"
 status: active
 pillar: ["teach"]
 artifact_url: "https://judges.pennai.law/"
+icon: "gavel"
 ---
 
 The Project's judiciary workstream — the **PennLaw-Judiciary AI Testbed** — provides federal and state judges and their chambers with structured AI access, training, and ongoing support, governed by a formal Memorandum of Understanding. The work spans use-case research, chambers-facing tools, and a continuous feedback loop with participating chambers.
