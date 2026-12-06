@@ -52,7 +52,8 @@ coverage:
     project: "/projects/judiciary/"
     paywall: true
 
-# Penn Carey Law's own stories about the Project's work.
+# Penn Carey Law's own stories about the Project's work. Headlines and dates are
+# from each story's page (h1 and published date), checked 2026-12-06.
 school:
   - date: 2026-11-12
     outlet: "Penn Carey Law"
@@ -60,3 +61,45 @@ school:
     url: "https://www.law.upenn.edu/live/news/19047-from-casebooks-to-code"
     topic: "Faculty-built tools"
     project: "/projects/"
+
+  - date: 2026-10-14
+    outlet: "Penn Carey Law"
+    title: "Setting a New Benchmark"
+    url: "https://www.law.upenn.edu/live/news/18976-setting-a-new-benchmark"
+    topic: "Judiciary"
+    project: "/projects/judiciary/"
+
+  - date: 2026-09-28
+    outlet: "Penn Carey Law"
+    title: "A New Trail Forward"
+    url: "https://www.law.upenn.edu/live/news/18906-a-new-trail-forward"
+    topic: "TRAIL"
+    project: "/about/"
+
+  - date: 2026-09-25
+    outlet: "Penn Carey Law"
+    title: "Charting the Course"
+    url: "https://www.law.upenn.edu/live/news/18905-charting-the-course"
+    topic: "Curriculum"
+    project: "/teach/"
+
+  - date: 2026-04-10
+    outlet: "Penn Carey Law"
+    title: "AI Law Lab Bootcamp"
+    url: "https://www.law.upenn.edu/live/news/18438-ai-law-lab-bootcamp"
+    topic: "Bootcamp"
+    project: "/events/bootcamp-2026/"
+
+  - date: 2026-04-01
+    outlet: "Penn Carey Law"
+    title: "Advancing AI Scholarship & Research"
+    url: "https://www.law.upenn.edu/live/news/18420-advancing-ai-scholarship-research"
+    topic: "Research"
+    project: "/research/"
+
+  - date: 2026-01-30
+    outlet: "Penn Carey Law"
+    title: "Forging the Future: AI at Penn Carey Law"
+    url: "https://www.law.upenn.edu/live/news/18278-forging-the-future-ai-at-penn-carey-law"
+    topic: "AI at Penn Carey Law"
+    project: "/about/"
