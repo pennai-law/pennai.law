@@ -9,6 +9,7 @@ toolkit_group: "teaching"
 audience: ["faculty"]
 availability: "public"
 version: "2024; revised August 2026"
+icon: "bot"
 ---
 
 The Project's model for a virtual TA is [Heron]({{< relref "/projects/heron" >}}): a course-bounded assistant that answers students in Slack from one course's materials, cites the source it used, and says plainly when the materials do not answer the question.

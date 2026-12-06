@@ -9,6 +9,7 @@ toolkit_group: "teaching"
 audience: ["faculty"]
 availability: "public"
 version: "August 2026"
+icon: "file-pen-line"
 ---
 
 Use this pattern when students need to demonstrate an independent first attempt **and** learn how to evaluate AI feedback. Students submit the protected first pass before opening an AI tool, then submit a revision and a short decision memo. The two artifacts answer different questions: What could the student do independently? What could the student improve while supervising assistance?

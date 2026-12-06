@@ -9,6 +9,7 @@ toolkit_group: "teaching"
 audience: ["faculty"]
 availability: "public"
 version: "Fall 2024; revised August 2026"
+icon: "file-text"
 ---
 
 Professor Struve's attribution-and-disclosure model for generative AI in a writing-intensive seminar, with sample AI-use disclosures students can adapt to specific use cases. The framework treats AI as a tool that requires attribution and process transparency.

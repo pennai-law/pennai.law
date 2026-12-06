@@ -11,4 +11,5 @@ external_url: "https://judges.pennai.law/"
 build:
   render: never
   list: always
+icon: "scale"
 ---

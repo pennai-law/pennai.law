@@ -12,12 +12,9 @@
 
   {{ if $projects }}
   <section class="cluster">
-    <div class="cluster-h"><h2>Projects in {{ .Title }}</h2><span>{{ printf "%02d" (len $projects) }}</span></div>
-    {{ $n := 0 }}
+    <div class="cluster-h"><h2>Projects in {{ .Title }}</h2></div>
     {{ range $projects.ByWeight }}
-      {{ $n = add $n 1 }}
       {{ partial "row.html" (dict
-          "num" (printf "%03d" $n)
           "title" .Title
           "url" .RelPermalink
           "desc" .Description

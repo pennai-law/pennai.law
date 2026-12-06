@@ -9,6 +9,7 @@ toolkit_group: "teaching"
 audience: ["faculty"]
 availability: "public"
 version: "August 2026"
+icon: "messages-square"
 ---
 
 Use this pattern when AI-assisted performance is itself relevant but the final artifact cannot, on its own, support the judgment you need to make about a student's understanding. Pair the disclosed work product with a short, independently completed task aimed at the **same learning outcome through different evidence**.

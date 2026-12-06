@@ -11,6 +11,7 @@ version: "August 2025; superseded August 2026"
 build:
   render: always
   list: never
+icon: "list"
 ---
 
 This page has been superseded by the main [Toolkit]({{< relref "/toolkit" >}}) landing page, which now organizes Project resources by use case.

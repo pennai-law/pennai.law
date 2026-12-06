@@ -10,12 +10,12 @@
   </header>
   {{ with hugo.Data.news }}
   <section class="cluster">
-    <div class="cluster-h"><h2>In the press</h2><span>{{ printf "%02d" (len .coverage) }}</span></div>
+    <div class="cluster-h"><h2>In the press</h2></div>
     {{ range sort .coverage "date" "desc" }}{{ partial "news-row.html" . }}{{ end }}
   </section>
   {{ with .school }}
   <section class="cluster">
-    <div class="cluster-h"><h2>From Penn Carey Law</h2><span>{{ printf "%02d" (len .) }}</span></div>
+    <div class="cluster-h"><h2>From Penn Carey Law</h2></div>
     {{ range sort . "date" "desc" }}{{ partial "news-row.html" . }}{{ end }}
   </section>
   {{ end }}

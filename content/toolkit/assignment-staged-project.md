@@ -9,6 +9,7 @@ toolkit_group: "teaching"
 audience: ["faculty"]
 availability: "public"
 version: "August 2026"
+icon: "milestone"
 ---
 
 Use this pattern for a substantial paper, research memorandum, policy project, drafting portfolio, or other work that should develop through feedback. Students submit a small number of meaningful checkpoints. Each stage has its own AI rule, so “AI permitted” never becomes an ambiguous course-wide instruction.

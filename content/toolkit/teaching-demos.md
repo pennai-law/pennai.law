@@ -9,6 +9,7 @@ toolkit_group: "teaching"
 audience: ["faculty"]
 availability: "public"
 version: "Fall 2024 demos; revised August 2026"
+icon: "monitor-play"
 ---
 
 These examples began as prompts for a Fall 2024 faculty session. They have been recast as reusable teaching patterns: class preparation, hypotheticals, practice problems, course assistants, and critique of AI output.

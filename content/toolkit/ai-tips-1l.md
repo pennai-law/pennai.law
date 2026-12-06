@@ -12,6 +12,7 @@ version: "August 2025; superseded December 2026"
 build:
   render: always
   list: never
+icon: "lightbulb"
 ---
 
 This page has been superseded. Its orientation talking points are now covered by the [1L Guidance on AI Use]({{< relref "guidance-1l" >}}), and the hands-on material from the Fall 2026 1L talk lives in the [1L guide to using Penn Claude as a study partner](https://resources.pennai.law/1L-guide).

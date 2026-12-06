@@ -8,11 +8,9 @@
   </header>
   {{ if .Pages }}
   <section class="cluster">
-    {{ $n := 0 }}
     {{ range .Pages }}
-      {{ $n = add $n 1 }}
       <div class="row">
-        <span class="row-num">{{ printf "%03d" $n }}</span>
+        <span class="row-num"></span>
         <a class="row-title" href="{{ .RelPermalink }}">{{ .Title }}</a>
         <span class="row-desc">{{ .Description }}</span>
       </div>

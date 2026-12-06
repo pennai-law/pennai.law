@@ -11,4 +11,5 @@ external_url: "https://resources.pennai.law/"
 build:
   render: never
   list: always
+icon: "layout-grid"
 ---

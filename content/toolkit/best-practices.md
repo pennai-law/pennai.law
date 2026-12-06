@@ -9,6 +9,7 @@ toolkit_group: "teaching"
 audience: ["faculty", "student"]
 availability: "public"
 version: "August 2025; revised August 2026"
+icon: "badge-check"
 ---
 
 This guide gives the durable principles behind the Project's teaching guidance. For copyable syllabus and assignment language, start with the [AI Syllabus Guide]({{< relref "syllabus-guide" >}}). For Penn-specific tool access and data-policy details, use the [AI Resources Portal](https://resources.pennai.law/).

@@ -9,6 +9,7 @@ toolkit_group: "teaching"
 audience: ["faculty"]
 availability: "public"
 version: "August 2026"
+icon: "search-check"
 ---
 
 Use this pattern when the learning goal is to verify, critique, and improve assisted legal work. Give every student the same AI-generated response or a controlled set of variants. Students audit the output against the record and governing authority, then submit corrections and a defensible replacement.

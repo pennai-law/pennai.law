@@ -9,6 +9,7 @@ toolkit_group: "student"
 audience: ["student"]
 availability: "public"
 version: "September 2025; revised August 2026"
+icon: "compass"
 ---
 
 Written for incoming 1Ls. This guide explains how to use AI tools as study support without substituting them for legal reasoning.

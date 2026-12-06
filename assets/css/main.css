@@ -496,3 +496,7 @@ body.search-open { overflow: hidden; }
 /* Project rows: a small line icon (Lucide) in the index column instead of a numeral. */
 .row-icon { color: var(--navy); line-height: 0; align-self: start; margin-top: 1px; }
 .row-icon .icon { display: block; width: 20px; height: 20px; }
+
+/* Homepage pillar cards: an icon replaces the 01/02/03 label. */
+.pillars .pillar-icon { color: var(--on-navy-head); line-height: 0; margin: 0 0 16px; }
+.pillars .pillar-icon .icon { width: 28px; height: 28px; }
