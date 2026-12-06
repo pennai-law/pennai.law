@@ -1,0 +1,62 @@
+# Press coverage of the Project's work, newest first.
+# Source: TRAIL media log (~/code/trail/Log_TRAIL-Media-Coverage_v0.md), from
+# Meredith Rovine's placement emails. Every headline and URL below was checked
+# against the live page (or, for Axios, the PDF on file) on 2026-12-06.
+# Use the outlet's own headline exactly, even when we would have written it differently.
+# paywall: true adds a "subscription" note. project: path of the related project page.
+
+coverage:
+  - date: 2026-12-03
+    outlet: "The Daily Pennsylvanian"
+    title: "How Penn Carey Law is bringing AI to federal courts"
+    url: "https://www.thedp.com/article/2026/12/penn-carey-law-ai-project-judiciary-chambers"
+    topic: "Judiciary"
+    project: "/projects/judiciary/"
+
+  - date: 2026-12-02
+    outlet: "Law.com (Legaltech News)"
+    title: "Penn Carey Law School Professors Are Building AI Tools for the Classroom"
+    url: "https://www.law.com/legaltechnews/2026/12/02/penn-carey-law-school-professors-are-building-ai-tools-for-the-classroom-/"
+    topic: "Faculty-built tools"
+    project: "/projects/"
+    paywall: true
+
+  - date: 2026-11-20
+    outlet: "The Philadelphia Inquirer"
+    title: "JudgeGPT? Artificial intelligence enters Philly judicial chambers, raising questions over accuracy."
+    url: "https://www.inquirer.com/crime/university-pennsylvania-penn-artificial-intelligence-ai-federal-court-judges-20261120.html"
+    topic: "Judiciary"
+    project: "/projects/judiciary/"
+    paywall: true
+
+  - date: 2026-11-16
+    outlet: "Axios Philadelphia"
+    title: "Claude AI aces Penn Law exams, outperforming top students"
+    url: "https://www.axios.com/local/philadelphia/2026/11/16/claude-ai-aces-penn-law-exams-outperforming-top-students"
+    topic: "Exam Taker"
+    project: "/projects/exam-taker/"
+    paywall: true
+
+  - date: 2026-11-09
+    outlet: "Axios Philadelphia"
+    title: "Penn Law trains judges to embrace AI as a virtual law clerk"
+    url: "https://www.axios.com/local/philadelphia/2026/11/09/penn-law-trains-judges-to-embrace-ai-as-a-virtual-law-clerk"
+    topic: "Judiciary"
+    project: "/projects/judiciary/"
+
+  - date: 2026-11-06
+    outlet: "The Legal Intelligencer"
+    title: "From ChatGPT to Court Chambers: Penn Program Aims to Build Judicial AI Fluency"
+    url: "https://www.law.com/thelegalintelligencer/2026/11/06/from-chatgpt-to-court-chambers-penn-program-aims-to-build-judicial-ai-fluency/"
+    topic: "Judiciary"
+    project: "/projects/judiciary/"
+    paywall: true
+
+# Penn Carey Law's own stories about the Project's work.
+school:
+  - date: 2026-11-12
+    outlet: "Penn Carey Law"
+    title: "From Casebooks to Code"
+    url: "https://www.law.upenn.edu/live/news/19047-from-casebooks-to-code"
+    topic: "Faculty-built tools"
+    project: "/projects/"
