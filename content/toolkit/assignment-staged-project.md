@@ -66,7 +66,7 @@ Publish a stage table with one of these labels for every required submission:
 - **Independent:** no generative AI for the stage's substantive work.
 - **Leads only:** AI may suggest search terms, issues, or possible sources; students must independently locate and evaluate them.
 - **Critique after submission/draft:** students first create the artifact, then may seek bounded feedback.
-- **Integrated and disclosed:** AI may assist specified work, with verification and a use statement.
+- **Permitted with disclosure:** AI may assist specified work, with verification and a use statement.
 
 Name covered activities—brainstorming, research, outlining, drafting, revising, citation checking, editing—rather than relying on labels alone. The [AI Syllabus Guide]({{< relref "syllabus-guide" >}}) provides copyable policy language.
 

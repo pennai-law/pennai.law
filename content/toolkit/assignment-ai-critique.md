@@ -109,7 +109,7 @@ Do not award points for finding trivia. A shorter audit that catches the conclus
 
 Research repeatedly shows that language models can produce plausible but unreliable legal output, and course grounding does not eliminate error. Those studies support the need for verification; they do not directly prove that this particular exercise improves student learning. Treat the package as an aligned design recommendation and evaluate it in your course.
 
-Useful legal sources include Choi, [“Off-the-Shelf Large Language Models Are Unreliable Judges”](https://doi.org/10.2139/ssrn.5188865), and Ouellette et al., [“Can AI Hold Office Hours?”](https://doi.org/10.2139/ssrn.5166938). The latter tested 185 questions in one patent-law corpus using October 2024 systems, so its error rates should not be generalized to every current tool or subject.
+Useful legal sources include Choi, [“Off-the-Shelf Large Language Models Are Unreliable Judges”](https://doi.org/10.1111/jels.70041), and Ouellette et al., [“Can AI Hold Office Hours?”](https://doi.org/10.2139/ssrn.5166938). The latter tested 185 questions in one patent-law corpus using late-2024 systems (GPT-4o, Claude 3.5 Sonnet, and NotebookLM), so its error rates should not be generalized to every current tool or subject.
 
 ## Related resources
 

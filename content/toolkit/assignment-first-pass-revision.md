@@ -113,9 +113,9 @@ Change the weights to match the course. If independent performance is the princi
 
 ## Evidence and limitations
 
-Backward design supports separating the capability to be learned from the evidence used to assess it. A legal-education experiment found that AI assistance can improve some work products, but it did not establish durable learning or independent competence. This package is therefore a design recommendation: no identified study directly compares learning outcomes from this precise sequence.
+Backward design supports separating the capability to be learned from the evidence used to assess it. A randomized trial with upper-level law students found that AI assistance improved speed and some measures of work quality on legal tasks, but it did not test durable learning or independent competence (Schwarcz et al., [“AI-Powered Lawyering”](https://doi.org/10.1177/2755323X261427048)). This package is therefore a design recommendation: no identified study directly compares learning outcomes from this precise sequence.
 
-Use the pattern to make the two performances observable, not to claim that revision with AI necessarily improves learning. For the broader validity frame, see Dawson et al., [“Validity Matters More Than Cheating”](https://doi.org/10.1080/02602938.2024.2386662), and Schwarcz et al., [“AI-Powered Lawyering”](https://doi.org/10.2139/ssrn.5162111).
+Use the pattern to make the two performances observable, not to claim that revision with AI necessarily improves learning. For the broader validity frame, see Dawson et al., [“Validity Matters More Than Cheating”](https://doi.org/10.1080/02602938.2024.2386662).
 
 ## Related resources
 

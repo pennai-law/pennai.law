@@ -58,7 +58,7 @@ Students should be able to:
 | 300-word explanation | Central choices, authority, and verification | Can become formulaic if prompts are generic |
 | New fact variation | Transfer of doctrine or strategy | Keep difficulty comparable across students |
 | Source defense | Research judgment and authority use | Do not reward database access or memorized citation detail |
-| Five-minute conference | Reasoning, audience, professional judgment | Requires calibration, scheduling, practice, and alternatives |
+| Short (5–8 minute) conference | Reasoning, audience, professional judgment | Requires calibration, scheduling, practice, and alternatives |
 | In-class application | Scalable individual evidence | Ensure accommodations and avoid turning it into an unrelated speed test |
 | Implementation sample | Review workload, scoring, and question quality | Not evidence of unsampled students' competence and not a substitute for an individually graded complement |
 

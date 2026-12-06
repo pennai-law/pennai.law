@@ -133,8 +133,8 @@ For prompting and iteration techniques, see the [Prompt Guide & Scenarios]({{< r
 ## Further reading
 
 - [ABA Formal Opinion 512: Generative Artificial Intelligence Tools](https://www.americanbar.org/content/dam/aba/administrative/professional_responsibility/ethics-opinions/aba-formal-opinion-512.pdf)
-- [Hallucination-Free? Assessing the Reliability of Leading AI Legal Research Tools](https://law.stanford.edu/wp-content/uploads/2024/05/Legal_RAG_Hallucinations.pdf)
-- [AI-Powered Lawyering: AI Reasoning Models, Retrieval Augmented Generation, and the Future of Legal Practice](https://papers.ssrn.com/abstract=5162111)
+- [Hallucination-Free? Assessing the Reliability of Leading AI Legal Research Tools](https://doi.org/10.1111/jels.12413)
+- [AI-Powered Lawyering: AI Reasoning Models, Retrieval Augmented Generation, and the Future of Legal Practice](https://doi.org/10.1177/2755323X261427048)
 - [GenAI in Legal Education: A Practical Guide for Professors and Students](https://www.cali.org/sites/default/files/GenAIinLegalEducationMunsterman-May2026.pdf)
 
 ## Acknowledgment
