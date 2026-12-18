@@ -28,4 +28,4 @@ Judges, clerks, and lawyers spend a great deal of an appeal moving back and fort
 
 ## Status
 
-Proof of concept built on a real appeal; a pilot with a law firm is being set up. The code is not yet public.
+In development in partnership with a major law firm, and tested on real appeals. The code is not yet public.
