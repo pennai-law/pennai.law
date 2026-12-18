@@ -11,7 +11,7 @@ pillar: ["build", "teach"]
 icon: "list-checks"
 ---
 
-MCQ Creator is the Project's productized version of the `law-mcq-generator` skill: a faculty-facing tool for drafting multiple-choice exam questions that pass the structural and psychometric quality checks the assessment literature actually expects.
+MCQ Creator is the Project's productized version of the [`law-mcq-generator`]({{< relref "/toolkit/faculty-skills" >}}) skill: a faculty-facing tool for drafting multiple-choice exam questions that pass the structural and psychometric quality checks the assessment literature actually expects.
 
 The point is to make it cheap to produce *good* MCQs — narrative- or fact-pattern-based, with plausible distractors, single best answers, and no clueing — instead of the cookie-cutter items most generators produce.
 
@@ -28,4 +28,4 @@ MCQs are a powerful teaching and assessment tool when they're built well and a w
 
 ## Status
 
-Active. The underlying `law-mcq-generator` skill is in production use; productization as a standalone tool is the next step.
+Active. The underlying `law-mcq-generator` skill is in production use and [available to install]({{< relref "/toolkit/faculty-skills" >}}); productization as a standalone tool is the next step.
