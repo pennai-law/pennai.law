@@ -56,4 +56,4 @@ The code is open source and built to be forked: **[github.com/pennai-law/heron](
 
 ## Status
 
-Active. Deployed in a Spring 2026 Intellectual Property course and written up as an early draft paper. A second instance was deployed in Prof. Tom Baker's Fall 2026 Torts course. v2, now in development, removes the need for a course Slack workspace so other faculty can adopt it.
+Active. Deployed in a Spring 2026 Intellectual Property course and written up as an early draft paper. Prof. Tom Baker adapted Heron into a browser-based assistant for his Fall 2026 Torts course. v2, now in development, removes the need for a course Slack workspace so other faculty can adopt it.

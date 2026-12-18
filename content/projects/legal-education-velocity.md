@@ -14,7 +14,7 @@ icon: "gauge"
 
 Legal Education at Model Velocity is a shipped artifact — a four-module microsite on what AI's pace of change means for legal education, paired with a cloned-voice narration, a 45-minute NotebookLM audio overview, and a set of 14 PDFs: a course guide, short summaries of the readings, and the source documents behind them.
 
-It went live April 19, 2026.
+It went live in April 2026.
 
 ## What it is
 
@@ -25,7 +25,7 @@ It went live April 19, 2026.
 
 ## Why it matters
 
-The artifact is the proof that a single faculty member, with the right tooling, can ship a polished, multi-format teaching resource in weeks rather than years. Its [colophon](https://polkwagner.com/legal-education/colophon.html) documents how: the tools, the judgment calls, and a recipe another faculty member can follow. It's also the reference output that the Course-Website Tooling project is generalizing — the next training package the Project ships should look like this one, but cost a fraction as much to produce.
+The artifact is the proof that a single faculty member, with the right tooling, can ship a polished, multi-format teaching resource in weeks rather than years. Its [colophon](https://polkwagner.com/legal-education/colophon.html) documents how: the tools, the judgment calls, and a recipe another faculty member can follow. It's also the reference output that the [Course-Website Tooling](/projects/course-website-tooling/) project is meant to generalize — the next training package the Project ships should look like this one, but cost a fraction as much to produce.
 
 ## Where to find it
 

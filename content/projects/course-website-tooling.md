@@ -12,7 +12,7 @@ pillar: ["build", "teach"]
 icon: "globe"
 ---
 
-Course-Website Tooling is the build layer underneath the Project's Training Materials work. It generalizes the Legal Education at Model Velocity microsite — the four-module microsite, the cloned-voice podcast pipeline, the NotebookLM audio overview, the auto-generated PDF summaries — into reusable templates that future training packages and course microsites can deploy without rebuilding from scratch.
+Course-Website Tooling is the build layer underneath the Project's Training Materials work. It generalizes the Legal Education at Model Velocity microsite — the four-module microsite, the cloned-voice narration pipeline, the NotebookLM audio overview, the PDF summaries — into reusable templates that future training packages and course microsites can deploy without rebuilding from scratch.
 
 Each new training package the Project ships should be a thin instantiation of this layer, not a one-off project.
 

@@ -1,8 +1,8 @@
 ---
 title: "Linked Brief"
-description: "Turns the briefs in an appeal and the record they cite into one linked PDF: every citation opens its source at the cited page, and every cited page links back to the briefs that rely on it."
+description: "Turns the briefs in an appeal and the record they cite into one linked PDF: each citation the tool can resolve opens its source at the cited page, and every cited page links back to the briefs that rely on it."
 date: 2026-11-20
-lastmod: 2026-12-06
+lastmod: 2026-12-18
 draft: false
 cluster: "practice"
 weight: 70

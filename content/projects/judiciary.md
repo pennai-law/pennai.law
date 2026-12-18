@@ -26,12 +26,12 @@ Polk Wagner's talks drawing on the Testbed are on his personal site: *AI in Cham
 
 ## What it is
 
-A research partnership across multiple federal courts and the Delaware Court of Chancery, organized around shared infrastructure, structured onboarding, and a regular cadence of feedback.
+A research partnership across multiple federal courts and state courts in Delaware and Maryland, organized around shared infrastructure, structured onboarding, and a regular cadence of feedback.
 
-- **Participating courts:** E.D. Pa., D.N.J., the Third Circuit, and the Delaware Court of Chancery — 25+ chambers and Pro Se offices across the four jurisdictions.
+- **Participating courts:** E.D. Pa., D.N.J., the Third Circuit, the Delaware Court of Chancery, and a Maryland state court — 25+ chambers and Pro Se offices in all.
 - **Infrastructure:** Shared workspace per chambers; orientation materials maintained across model upgrades; onboarding scripts; a formal Memorandum of Understanding.
 - **Cadence:** Monthly Zoom feedback meetings, plus one-on-one sessions with individual chambers as needs arise.
-- **Deliverables:** Orientation guide, best-practices documents distilled from clerk interviews, activity reports.
+- **Deliverables:** Orientation guide, best-practices documents distilled from clerk interviews, and the Judicial AI Portal.
 
 ## What we've learned (so far)
 
@@ -61,7 +61,7 @@ The Testbed is producing a working empirical picture of where AI helps in chambe
 
 **Emerging governance issues:**
 
-- AI-generated filings from litigants — both pro se and represented — with fabricated quotes and plausible-sounding but legally unsound arguments.
+- AI-generated filings, mostly from self-represented litigants, with invented quotations from real cases and plausible-sounding but legally unsound arguments.
 - Judicial-ethics questions reaching the Judicial Conference level.
 - The transparency question — what should the public know about how chambers use AI?
 
@@ -71,4 +71,4 @@ Active and expanding. Monthly meetings with 25+ chambers continue; the orientati
 
 ## Sensitivity
 
-The most external-facing of the Project's workstreams. Chambers context is presumptively confidential. Public materials describe the program structure and aggregated findings — not the work of any individual chambers.
+The most external-facing of the Project's workstreams. Public materials describe the program structure and aggregated findings, and never tie a finding to an identifiable judge or chambers without consent.

@@ -14,7 +14,7 @@ icon: "presentation"
 
 Training Materials produces a complete AI training package for legal-education audiences — modules, exercises, microsites, and the accompanying media — and pitches a cross-Penn version of the same package in collaboration with Bhuvnesh Jain.
 
-The reference output is the [Legal Education at Model Velocity](/projects/legal-education-velocity/) microsite: four modules, a cloned-voice podcast, a NotebookLM audio overview, and a stack of PDF summaries. This project's job is to keep producing work in that mold and to widen its audience.
+The reference output is the [Legal Education at Model Velocity](/projects/legal-education-velocity/) microsite: four modules, a cloned-voice narration, a NotebookLM audio overview, and a set of PDFs: a course guide, reading summaries, and the source documents. This project's job is to keep producing work in that mold and to widen its audience.
 
 ## The 1L talk and guide (Fall 2026)
 
