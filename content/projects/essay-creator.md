@@ -7,6 +7,7 @@ cluster: "assessment-tools"
 weight: 30
 workstream: "02-assessment-tools/essay-creator"
 status: active
+github: "pennai-law/law-faculty-skills/tree/main/law-essay-generator"
 pillar: ["build", "teach"]
 icon: "pen-line"
 ---

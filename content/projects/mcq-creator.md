@@ -7,6 +7,7 @@ cluster: "assessment-tools"
 weight: 40
 workstream: "02-assessment-tools/mcq-creator"
 status: active
+github: "pennai-law/law-faculty-skills/tree/main/law-mcq-generator"
 pillar: ["build", "teach"]
 icon: "list-checks"
 ---
