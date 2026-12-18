@@ -2,7 +2,7 @@
 title: "Exam Taker"
 description: "The AI Final Exam Project — can current AI pass real Penn Carey Law finals when its work is graded blind, on the curve, by the faculty who wrote the exams? Wave 1 results are in."
 date: 2026-05-09
-lastmod: 2026-12-03
+lastmod: 2026-12-18
 draft: false
 cluster: "assessment-tools"
 weight: 20
@@ -45,4 +45,4 @@ Wave 2 (Fall 2026) widens faculty participation.
 
 ## Status
 
-Active. Wave 1 is complete and written up; Wave 2 is running this fall under Penn IRB approval. Shares the underlying pipeline with the Exam Grader project.
+Active. Wave 1 is complete and written up; Wave 2 is running in Fall 2026 under Penn IRB approval. Shares the underlying pipeline with the Exam Grader project.

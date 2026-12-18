@@ -2,7 +2,7 @@
 title: "Casebook Builder"
 description: "Curate and edit cases into custom course casebooks at a fraction of the commercial cost — live in Torts (Fall 2026), with Patent Law and Legislation pilots in Spring 2027."
 date: 2026-05-09
-lastmod: 2026-09-18
+lastmod: 2026-12-18
 draft: false
 cluster: "teaching-tools"
 weight: 20
@@ -15,7 +15,7 @@ home: 5
 
 Casebook Builder is the Project's tool for turning a faculty member's case list into a custom course casebook. Give it the cases you want; it fetches the full opinions, edits them down to casebook form — main cases, squibs, contrast cases, comprehension and discussion questions, and explanatory notes — and assembles them into units and a finished book ready for student distribution. It came out of a faculty conversation about the $300–500 commercial casebook problem: AI plus the right tooling should let faculty assemble exactly the casebook their course needs at a fraction of the cost.
 
-Tom Baker's Torts casebook, built with the tool, shipped in August 2026 and is live with students in Fall 2026 — the Project's first complete casebook. Two more pilots follow in Spring 2027: Polk Wagner building Patent Law, and Ted Ruger building Legislation.
+Tom Baker's Torts casebook, built with the tool, shipped in August 2026 and was the course text for his Fall 2026 Torts students — the Project's first complete casebook. Two more pilots follow in Spring 2027: Polk Wagner building Patent Law, and Ted Ruger building Legislation.
 
 ## What we're doing
 
@@ -31,4 +31,4 @@ Commercial casebooks are expensive, slow to update, and rarely a perfect fit for
 
 ## Status
 
-Active. Torts (Tom Baker) shipped August 2026 and is live with students in Fall 2026 — the tool's first complete casebook. Patent Law (Polk Wagner) and Legislation (Ted Ruger) pilots are next, both targeting Spring 2027. The tool isn't yet ready for general faculty use; wider release follows those pilots and a debrief.
+Active. Torts (Tom Baker) shipped August 2026 and was the course text for his Fall 2026 Torts students — the tool's first complete casebook. Patent Law (Polk Wagner) and Legislation (Ted Ruger) pilots are next, both targeting Spring 2027. The tool isn't yet ready for general faculty use; wider release follows those pilots and a debrief.

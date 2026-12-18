@@ -2,7 +2,7 @@
 title: "Judiciary — Teaching the Bench"
 description: "Working with federal and state courts on the practical use of AI tools — through training, research, chambers-facing tools, and structured feedback."
 date: 2026-05-07
-lastmod: 2026-12-03
+lastmod: 2026-12-18
 draft: false
 cluster: "judiciary"
 workstream: "04-judiciary"
@@ -21,6 +21,8 @@ Per the Project's pillar architecture, this work sits in **Teach** — judicial 
 ## The Judicial AI Portal
 
 The public face of the work is the [Judicial AI Portal](https://judges.pennai.law/), a plain-language resource for federal judges and chambers staff. It explains how AI tools differ from the legal research systems judges already trust, sorts observed chambers use cases by risk (drawn from the Testbed, reported in aggregate with chambers de-identified), and sets out guardrails for verification and confidentiality. It was prepared for the AI plenary at the 2026 Judicial Conference of the Sixth Circuit and went public on August 28, 2026. Openly licensed (CC BY 4.0).
+
+Polk Wagner's talks drawing on the Testbed are on his personal site: *AI in Chambers* at the Sixth Circuit Judicial Conference ([slides](https://polkwagner.com/slides/ai-in-chambers-sixth-circuit/), August 2026) and *AI in Chambers: Where It Helps, Where It Fails, and How to Tell* at the Federal Judicial Center's National Symposium for U.S. Court of Appeals Judges ([slides](https://polkwagner.com/slides/ai-in-chambers-fjc/), October 2026).
 
 ## What it is
 

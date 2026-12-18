@@ -2,6 +2,7 @@
 title: "AI Law Lab Bootcamp"
 description: "A 2-credit, intensive 2-weekend capstone course built around hands-on AI legal-tool simulations. Two parallel tracks — Corporate (M&A due diligence) and Litigation (analytics & predictive strategy)."
 date: 2026-03-21
+lastmod: 2026-12-18
 weight: 10
 event_type: "course"
 event_status: "past"
@@ -9,7 +10,7 @@ event_dates: "March 21–22 and 28–29, 2026"
 audience: ["student"]
 ---
 
-A 2-credit, intensive 2-weekend capstone course delivered March 21–22 and 28–29, 2026. Practice-oriented, built around hands-on simulations using real AI legal tools.
+A 2-credit, intensive 2-weekend capstone course delivered March 21–22 and 28–29, 2026. Practice-oriented, built around hands-on simulations using real AI legal tools. A two-page [summary of both tracks](https://polkwagner.com/legal-education/pdfs/ai-law-lab-bootcamps-summary.pdf) (PDF) is part of the Legal Education at Model Velocity materials.
 
 ## Two parallel tracks
 

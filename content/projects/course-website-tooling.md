@@ -2,6 +2,7 @@
 title: "Course-Website Tooling"
 description: "Generalize the Legal Education at Model Velocity microsite into reusable templates the Project and others can deploy quickly."
 date: 2026-05-09
+lastmod: 2026-12-18
 draft: false
 cluster: "teaching-tools"
 weight: 30
@@ -23,7 +24,7 @@ Each new training package the Project ships should be a thin instantiation of th
 
 ## Why this matters
 
-The Legal Education microsite proved out a content + audio + microsite formula that works. The cost of producing the next package is mostly determined by how much of that formula has to be rebuilt versus how much is already in template form. This project is the difference between producing one nice microsite a year and producing five.
+The Legal Education microsite proved out a content + audio + microsite formula that works. Its [colophon](https://polkwagner.com/legal-education/colophon.html) records the stack and process the templates start from. The cost of producing the next package is mostly determined by how much of that formula has to be rebuilt versus how much is already in template form. This project is the difference between producing one nice microsite a year and producing five.
 
 ## Status
 
