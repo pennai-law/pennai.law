@@ -62,6 +62,18 @@ disableKinds = ["taxonomy", "term"]
     name = "Contact"
     url = "/contact/"
     weight = 60
+  [[menus.main]]
+    name = "GitHub"
+    url = "https://github.com/pennai-law"
+    weight = 70
+    [menus.main.params]
+      external = true
+  [[menus.main]]
+    name = "Penn Carey Law"
+    url = "https://www.law.upenn.edu"
+    weight = 80
+    [menus.main.params]
+      external = true
 
 # Pillar landing pages (linked from home + breadcrumbs, not main nav)
 [[menus.pillars]]
