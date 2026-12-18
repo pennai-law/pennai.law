@@ -2,7 +2,7 @@
 title: "Course Materials"
 description: "An extraction primitive: turn the messy artifacts of a real course — PDFs, slide decks, casebook excerpts, syllabi — into clean structured text that downstream tools can use."
 date: 2026-05-08
-lastmod: 2026-05-09
+lastmod: 2026-12-18
 draft: false
 cluster: "teaching-tools"
 weight: 10
@@ -19,7 +19,7 @@ It's not a casebook-creation project. It's the layer that makes casebook creatio
 
 ## What we're doing
 
-- Maintain the `materials-md` extraction toolchain — a deterministic CLI that converts PDFs, DOCX, PPTX, and HTML to clean markdown.
+- Maintain the [materials-converter](https://github.com/pennai-law/materials-converter) toolchain — `materials-convert`, a deterministic CLI that converts PDFs, DOCX, PPTX, and HTML to clean markdown — and the `materials-md` skill that wraps it, published with the Project's [AI skills for law faculty]({{< relref "/toolkit/faculty-skills" >}}).
 - Handle the cases that matter for legal materials: scanned casebook pages, court opinions in messy formats, slide decks with speaker notes, structured tables of cases.
 - Ship the output in a shape downstream Project tools can use directly — Heron's retrieval, exam-grader's reference texts, class-simulations' problem stems, casebook-builder's source corpus.
 

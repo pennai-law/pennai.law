@@ -34,7 +34,7 @@ The AI Project is part of **TRAIL** (Technology, Regulation, AI, and the Law), P
 
 ## Director
 
-The Project is directed by **Polk Wagner**, Deputy Dean for Academic Affairs and Innovation at Penn Carey Law.
+The Project is directed by **Polk Wagner**, Deputy Dean for Academic Affairs and Innovation at Penn Carey Law. His own writing on AI and law, and his talks to judges on AI in chambers, are on his personal site, [polkwagner.com](https://polkwagner.com/#ailaw).
 
 ## Contact
 

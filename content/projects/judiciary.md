@@ -2,7 +2,7 @@
 title: "Judiciary — Teaching the Bench"
 description: "Working with federal and state courts on the practical use of AI tools — through training, research, chambers-facing tools, and structured feedback."
 date: 2026-05-07
-lastmod: 2026-12-03
+lastmod: 2026-12-18
 draft: false
 cluster: "judiciary"
 workstream: "04-judiciary"
@@ -22,14 +22,16 @@ Per the Project's pillar architecture, this work sits in **Teach** — judicial 
 
 The public face of the work is the [Judicial AI Portal](https://judges.pennai.law/), a plain-language resource for federal judges and chambers staff. It explains how AI tools differ from the legal research systems judges already trust, sorts observed chambers use cases by risk (drawn from the Testbed, reported in aggregate with chambers de-identified), and sets out guardrails for verification and confidentiality. It was prepared for the AI plenary at the 2026 Judicial Conference of the Sixth Circuit and went public on August 28, 2026. Openly licensed (CC BY 4.0).
 
+Polk Wagner's talks drawing on the Testbed are on his personal site: *AI in Chambers* at the Sixth Circuit Judicial Conference ([slides](https://polkwagner.com/slides/ai-in-chambers-sixth-circuit/), August 2026) and *AI in Chambers: Where It Helps, Where It Fails, and How to Tell* at the Federal Judicial Center's National Symposium for U.S. Court of Appeals Judges ([slides](https://polkwagner.com/slides/ai-in-chambers-fjc/), October 2026).
+
 ## What it is
 
-A research partnership across multiple federal courts and the Delaware Court of Chancery, organized around shared infrastructure, structured onboarding, and a regular cadence of feedback.
+A research partnership across multiple federal courts and state courts in Delaware and Maryland, organized around shared infrastructure, structured onboarding, and a regular cadence of feedback.
 
-- **Participating courts:** E.D. Pa., D.N.J., the Third Circuit, and the Delaware Court of Chancery — 25+ chambers and Pro Se offices across the four jurisdictions.
+- **Participating courts:** E.D. Pa., D.N.J., the Third Circuit, the Delaware Court of Chancery, and a Maryland state court — 25+ chambers and Pro Se offices in all.
 - **Infrastructure:** Shared workspace per chambers; orientation materials maintained across model upgrades; onboarding scripts; a formal Memorandum of Understanding.
 - **Cadence:** Monthly Zoom feedback meetings, plus one-on-one sessions with individual chambers as needs arise.
-- **Deliverables:** Orientation guide, best-practices documents distilled from clerk interviews, activity reports.
+- **Deliverables:** Orientation guide, best-practices documents distilled from clerk interviews, and the Judicial AI Portal.
 
 ## What we've learned (so far)
 
@@ -59,7 +61,7 @@ The Testbed is producing a working empirical picture of where AI helps in chambe
 
 **Emerging governance issues:**
 
-- AI-generated filings from litigants — both pro se and represented — with fabricated quotes and plausible-sounding but legally unsound arguments.
+- AI-generated filings, mostly from self-represented litigants, with invented quotations from real cases and plausible-sounding but legally unsound arguments.
 - Judicial-ethics questions reaching the Judicial Conference level.
 - The transparency question — what should the public know about how chambers use AI?
 
@@ -69,4 +71,4 @@ Active and expanding. Monthly meetings with 25+ chambers continue; the orientati
 
 ## Sensitivity
 
-The most external-facing of the Project's workstreams. Chambers context is presumptively confidential. Public materials describe the program structure and aggregated findings — not the work of any individual chambers.
+The most external-facing of the Project's workstreams. Public materials describe the program structure and aggregated findings, and never tie a finding to an identifiable judge or chambers without consent.

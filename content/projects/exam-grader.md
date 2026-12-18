@@ -2,7 +2,7 @@
 title: "Exam Grader"
 description: "AI grading for law-school essay exams that learns from the professor's own grading. First run alongside faculty grading on the Spring 2026 Intellectual Property final."
 date: 2026-05-09
-lastmod: 2026-12-06
+lastmod: 2026-12-18
 draft: false
 cluster: "assessment-tools"
 weight: 10
@@ -15,7 +15,7 @@ icon: "clipboard-check"
 
 Exam Grader is the Project's tool for grading law-school essay exams. It doesn't grade against a model answer: students can take different defensible positions, and the tool scores the quality of the reasoning. It learns the standard from essays the faculty member has already graded, then scores the rest against a fixed rubric and explains each score.
 
-The first real run was one essay question on the Spring 2026 Intellectual Property final at Penn Carey Law. Polk Wagner graded every answer himself. The tool scored the same answers alongside him for comparison, and its scores did not count toward grades. Students received written feedback that the tool drafted and he reviewed.
+The first real run was one essay question on the Spring 2026 Intellectual Property final at Penn Carey Law. Polk Wagner graded every answer himself. The tool scored the same answers alongside him for comparison, and its scores did not count toward grades. Every student was offered written feedback, drafted with AI from his scores and reviewed by him.
 
 ## What we're doing
 
