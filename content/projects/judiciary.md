@@ -7,6 +7,7 @@ draft: false
 cluster: "judiciary"
 workstream: "04-judiciary"
 status: active
+github: "pennai-law/judicial-ai-resources"
 pillar: ["teach"]
 artifact_url: "https://judges.pennai.law/"
 icon: "gavel"

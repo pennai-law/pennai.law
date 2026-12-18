@@ -8,6 +8,7 @@ cluster: "teaching-tools"
 weight: 40
 workstream: "03-teaching-tools/heron"
 status: active
+github: "pennai-law/heron"
 pillar: ["build", "teach"]
 icon: "bird"
 ---

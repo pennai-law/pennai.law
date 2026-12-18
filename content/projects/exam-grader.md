@@ -8,6 +8,7 @@ cluster: "assessment-tools"
 weight: 10
 workstream: "02-assessment-tools/exam-grader"
 status: active
+github: "pennai-law/essay-grader"
 pillar: ["build", "research"]
 icon: "clipboard-check"
 ---

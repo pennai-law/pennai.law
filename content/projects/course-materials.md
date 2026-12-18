@@ -8,6 +8,7 @@ cluster: "teaching-tools"
 weight: 10
 workstream: "03-teaching-tools/course-materials"
 status: active
+github: "pennai-law/materials-converter"
 pillar: ["build", "teach"]
 icon: "library"
 ---
