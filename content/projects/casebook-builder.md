@@ -56,7 +56,19 @@ Both books are printed on demand through Amazon Kindle Direct Publishing (KDP), 
 
 ## Use it
 
-The code is on GitHub under the MIT license: [pennai-law/casebook-builder](https://github.com/pennai-law/casebook-builder). Start with the [workflow guide](https://github.com/pennai-law/casebook-builder/blob/main/docs/how-a-book-gets-made.md) and the two-case example, which builds in about a minute. It's a command-line tool. A faculty member comfortable with Claude Code or a similar agent can run it, and the Project is glad to help colleagues get started.
+The code is on GitHub under the MIT license: [pennai-law/casebook-builder](https://github.com/pennai-law/casebook-builder). It's a command-line tool, and the easiest way to run it is to let an AI coding agent drive it. A faculty member who has used Claude Code or a similar agent can get a first chapter built in an afternoon, and the Project is glad to help colleagues get started.
+
+**What you need**
+
+- **A Mac, Windows or Linux computer** with **Python 3.11 or later** and **Typst**, the open-source typesetter that sets the book. Both are free.
+- **Claude Code**, Anthropic's coding agent, which does the editing and drafting under your direction. It runs on a paid Claude plan or an Anthropic API key.
+- **Codex**, OpenAI's coding agent, for the independent second review. It runs on a ChatGPT plan or an OpenAI API key. Codex is optional, but the two-reviewer loop is how version 2 catches what one reviewer misses.
+- **A free CourtListener account and API token**, which the engine uses to fetch opinions.
+- **A Kindle Direct Publishing account**, free, if you want a print edition.
+
+The engine itself is plain Python: it calls no AI service, and the checks that verify every excerpt run on your own machine. AI use is billed only through your Claude and OpenAI plans or keys.
+
+**Where to start.** Read the [workflow guide](https://github.com/pennai-law/casebook-builder/blob/main/docs/how-a-book-gets-made.md), then build the two-case example in the repository, which takes about a minute. From there, ask the agent to set up a book for your course: you pick the cases, and it drafts the specs, fetches the opinions and builds the first chapter for you to review.
 
 ## Status
 
