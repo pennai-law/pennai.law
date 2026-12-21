@@ -1,6 +1,6 @@
 ---
 title: "Casebook Builder"
-description: "An open-source engine that turns public-domain judicial opinions, edited by the author, into a verified, print-ready casebook. It produced Tom Baker's Torts casebook (Fall 2026, in an earlier version) and the two-volume Patent Law & Policy (Spring 2027). Free for any faculty member to use."
+description: "An open-source tool for building a casebook with AI. The author selects the cases and decides what students should read; AI edits the opinions, checks every excerpt against the full text, and produces a print-ready book. It built Tom Baker's Torts casebook (Fall 2026, in an earlier version) and the two-volume Patent Law & Policy (Spring 2027). Free for any faculty member to use."
 date: 2026-05-09
 lastmod: 2026-12-21
 draft: false
