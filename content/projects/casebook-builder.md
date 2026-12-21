@@ -1,6 +1,6 @@
 ---
 title: "Casebook Builder"
-description: "An open-source tool for building a casebook with AI. The author selects the cases and decides what students should read; AI edits the opinions, checks every excerpt against the full text, and produces a print-ready book. It built Tom Baker's Torts casebook (Fall 2026, in an earlier version) and the two-volume Patent Law & Policy (Spring 2027). Free for any faculty member to use."
+description: "An open-source tool for building a casebook with AI. The author selects the cases and decides what students should read; AI edits the opinions, checks every excerpt against the full text, and produces a print-ready book. Version 1 built Tom Baker's Torts casebook (Fall 2026); version 2 built the two-volume Patent Law & Policy (Spring 2027). Free for any faculty member to use."
 date: 2026-05-09
 lastmod: 2026-12-21
 draft: false
@@ -17,24 +17,29 @@ home: 5
 
 <img src="/projects/casebook-builder-icon.svg" alt="Casebook Builder icon: a shield enclosing an open book" width="96" height="96" style="float:right;margin:0 0 1rem 1.5rem">
 
-**Casebook Builder turns a faculty member's edits of public-domain opinions into a finished casebook: a verified PDF for students and a print-ready paperback.** The author decides which cases go in, where each one is cut, and what the notes say. The engine assembles the book, checks every excerpt against the full opinion, and refuses to print anything it can't verify.
+**Casebook Builder is the AI Project's tool for making casebooks with AI.** The author selects the cases and decides what students should read. AI does the production work: excerpting the opinions, checking the excerpts against the full text, drafting and reviewing, and setting the result as a book students can read on screen or buy in print.
 
-It came out of a faculty conversation about the $300–500 commercial casebook. Assembling exactly the book a course needs has been too much work to do by hand. With an engine that does the mechanical part, and AI agents that help with research and review, one faculty member can produce a book that holds up against a commercial casebook, and give it to students at a fraction of the commercial price.
+It came out of a faculty conversation about the $300–500 commercial casebook. Assembling exactly the book a course needs has been too much work to do by hand. With AI doing the mechanical part, one faculty member can produce a book that holds up against a commercial casebook, and give it to students at a fraction of the commercial price.
 
-## What it has produced
+The tool has been through two versions, each proved out on a real course.
 
-**Torts (Tom Baker, Fall 2026).** The Project's first complete casebook was Tom Baker's *Torts: Cases and Materials*, an open-access casebook with materials from John Fabian Witt and Karen M. Tani, and the course text for his Fall 2026 Torts students. He built it with an earlier, prompt-driven version of the Casebook Builder. AI proposed the cuts to each opinion and drafted squibs with discussion questions in his voice; Baker and a team of reviewers checked and corrected the drafts. The result is an 800-page casebook under a Creative Commons license, published as a free hyperlinked electronic edition and as a print-on-demand [paperback on Amazon](https://www.amazon.com/dp/B0HG6J2MQR) through KDP; notes drawn from Witt and Tani's openly licensed casebook are reprinted with attribution.
+## Version 1: Torts (Fall 2026)
 
-**Patent Law & Policy (Polk Wagner, Spring 2027).** Polk Wagner's two-volume ***Patent Law & Policy*** is the first book built end to end with the current engine. Volume I (Patentability) and Volume II (Enforcement) run to about 850 pages and are the course text for his Spring 2027 Patent Law course. The original editorial text is licensed CC BY-NC-SA 4.0, and both volumes are available in paperback on Amazon. [LINKS: Volume I and II Amazon listings]
+The first version was a set of staged AI prompts, run in Claude and Codex sessions with a person reviewing every step. For each case, AI proposed the cuts to the opinion and a human adjusted them; AI then drafted a short squib with two discussion questions in the author's voice; the units were assembled and rendered to PDF. Accuracy rested on careful reading: AI compared each excerpt with the source, and a team of reviewers checked and corrected the drafts.
 
-The two books reflect different editorial choices: discussion questions or none, AI-drafted squibs or author-written notes, reprinted notes from other open casebooks or citations only. The public release makes those choices settings rather than hard-wired rules, and ships both books' styles as presets.
+Tom Baker used it to build ***Torts: Cases and Materials***, an open-access casebook with materials from John Fabian Witt and Karen M. Tani, for his Fall 2026 Torts students. The result is an 800-page casebook under a Creative Commons license, published as a free hyperlinked electronic edition and as a print-on-demand [paperback on Amazon](https://www.amazon.com/dp/B0HG6J2MQR) through KDP. Notes drawn from Witt and Tani's openly licensed casebook are reprinted with attribution.
 
-## How it works
+## Version 2: Patent Law & Policy (Spring 2027)
 
-- **The author edits; the engine assembles.** Each opinion is fetched once from CourtListener or the Caselaw Access Project and never edited by hand. Every cut, inserted summary and OCR repair is a declared operation in a small spec file.
-- **Every excerpt is verified.** Before rendering, the engine checks the assembled text against the full opinion: every cut is marked, only a short list of things is removed silently, and nothing is added that the spec didn't declare. After rendering, it checks the PDF against what was supposed to print.
-- **Two reviewers, in a loop.** In the patent book each part was reviewed independently by Claude and by Codex against written editorial rules, revised, and reviewed again until both approved.
-- **Print-ready output.** One command builds a 7 × 10 paperback interior with the Contents, a Table of Cases, an Index and a statutory appendix, and runs the print checks. The workflow guide covers the cover, ISBN and proof.
+The current version turns the prompts into an open-source engine, so that the guarantees that mattered most are enforced by code rather than by review alone.
+
+- **The author's edits are declared, not typed over.** Each opinion is fetched once from CourtListener or the Caselaw Access Project and never edited by hand. Every cut, inserted summary and OCR repair is a declared operation in a small spec file.
+- **Every excerpt is verified mechanically.** Before rendering, the engine checks the assembled text against the full opinion: every cut is marked, only a short list of things is removed silently, and nothing is added that the spec didn't declare. After rendering, it checks the PDF against what was supposed to print.
+- **Two reviewers, in a loop.** Each part was reviewed independently by Claude and by Codex against written editorial rules, revised, and reviewed again until both approved.
+- **Print-ready output.** One command builds a 7 × 10 paperback interior with the Contents, a Table of Cases, an Index and a statutory appendix, and runs the print checks.
+- **Editorial choices are settings.** Discussion questions or none, AI-drafted squibs or author-written notes, reprinted open-licensed notes or citations only: the release ships the Patent and Torts styles as presets, along with a neutral default.
+
+Polk Wagner used it to build the two-volume ***Patent Law & Policy***, the course text for his Spring 2027 Patent Law course. Volume I (Patentability) and Volume II (Enforcement) run to about 850 pages. The original editorial text is licensed CC BY-NC-SA 4.0, and both volumes are available in paperback on Amazon. [LINKS: Volume I and II Amazon listings]
 
 Every book carries a small credit line on its copyright page, *Created by the Penn Carey Law AI Project Casebook Builder · pennai.law/casebook*, and the Casebook Builder mark on its back cover and spine.
 
@@ -55,4 +60,4 @@ The code is on GitHub under the MIT license: [pennai-law/casebook-builder](https
 
 ## Status
 
-Active. The engine is public and stable enough to build a full book. Next: a digital edition with live links to the full opinions, a simpler path for faculty who don't use the command line, and more books.
+Active. Version 2 is public and stable enough to build a full book. Next: a digital edition with live links to the full opinions, a simpler path for faculty who don't use the command line, and more books.
