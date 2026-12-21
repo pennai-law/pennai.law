@@ -23,7 +23,7 @@ It came out of a faculty conversation about the $300–500 commercial casebook. 
 
 ## What it has produced
 
-**Torts (Tom Baker, Fall 2026).** The Project's first complete casebook was Tom Baker's *Torts: Cases and Materials*, an open-access casebook with materials from John Fabian Witt and Karen M. Tani, and the course text for his Fall 2026 Torts students. He built it with an earlier, prompt-driven version of the Casebook Builder. AI proposed the cuts to each opinion and drafted squibs with discussion questions in his voice; Baker and a team of reviewers checked and corrected the drafts. The result is an 800-page casebook under a Creative Commons license, published as a free hyperlinked electronic edition and as a [paperback on Amazon](https://www.amazon.com/dp/B0HG6J2MQR); notes drawn from Witt and Tani's openly licensed casebook are reprinted with attribution.
+**Torts (Tom Baker, Fall 2026).** The Project's first complete casebook was Tom Baker's *Torts: Cases and Materials*, an open-access casebook with materials from John Fabian Witt and Karen M. Tani, and the course text for his Fall 2026 Torts students. He built it with an earlier, prompt-driven version of the Casebook Builder. AI proposed the cuts to each opinion and drafted squibs with discussion questions in his voice; Baker and a team of reviewers checked and corrected the drafts. The result is an 800-page casebook under a Creative Commons license, published as a free hyperlinked electronic edition and as a print-on-demand [paperback on Amazon](https://www.amazon.com/dp/B0HG6J2MQR) through KDP; notes drawn from Witt and Tani's openly licensed casebook are reprinted with attribution.
 
 **Patent Law & Policy (Polk Wagner, Spring 2027).** Polk Wagner's two-volume ***Patent Law & Policy*** is the first book built end to end with the current engine. Volume I (Patentability) and Volume II (Enforcement) run to about 850 pages and are the course text for his Spring 2027 Patent Law course. The original editorial text is licensed CC BY-NC-SA 4.0, and both volumes are available in paperback on Amazon. [LINKS: Volume I and II Amazon listings]
 
@@ -40,7 +40,7 @@ Every book carries a small credit line on its copyright page, *Created by the Pe
 
 ## From finished book to Amazon
 
-The Patent Law volumes are printed on demand through Amazon Kindle Direct Publishing (KDP), so nothing is printed until a student orders a copy and the book can be corrected between terms. The pipeline, documented step by step in the [print guide](https://github.com/pennai-law/casebook-builder/blob/main/docs/print-and-kdp.md):
+Both books are printed on demand through Amazon Kindle Direct Publishing (KDP), so nothing is printed until a student orders a copy and the book can be corrected between terms. The pipeline, documented step by step in the [print guide](https://github.com/pennai-law/casebook-builder/blob/main/docs/print-and-kdp.md):
 
 1. **Lock the content.** Print only from a verified build whose inputs are recorded in a content lock.
 2. **Create the paperback in KDP** and take the free ISBN.
