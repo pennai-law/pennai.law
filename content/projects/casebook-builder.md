@@ -11,6 +11,7 @@ status: active
 github: "pennai-law/casebook-builder"
 pillar: ["build", "teach"]
 icon: "book-open"
+aliases: ["/casebook-builder/"]
 home: 5
 ---
 
@@ -33,7 +34,18 @@ Polk Wagner's ***Patent Law & Policy*** is the first book built end to end with 
 - **Two reviewers, in a loop.** In the patent book each part was reviewed independently by Claude and by Codex against written editorial rules, revised, and reviewed again until both approved.
 - **Print-ready output.** One command builds a 7 × 10 paperback interior with the Contents, a Table of Cases, an Index and a statutory appendix, and runs the print checks. The workflow guide covers the cover, ISBN and proof.
 
-Every book carries a small credit line on its copyright page: *Created by the Penn Carey Law AI Project Casebook Builder.*
+Every book carries a small credit line on its copyright page, *Created by the Penn Carey Law AI Project Casebook Builder · pennai.law/casebook-builder*, and the Casebook Builder mark on its back cover and spine.
+
+## From finished book to Amazon
+
+The Patent Law volumes are printed on demand through Amazon Kindle Direct Publishing (KDP), so nothing is printed until a student orders a copy and the book can be corrected between terms. The pipeline, documented step by step in the [print guide](https://github.com/pennai-law/casebook-builder/blob/main/docs/print-and-kdp.md):
+
+1. **Lock the content.** Print only from a verified build whose inputs are recorded in a content lock.
+2. **Create the paperback in KDP** and take the free ISBN.
+3. **Build the print interior.** One command produces the KDP-ready PDF with the ISBN on the copyright page and runs the print checks.
+4. **Make the cover,** sized to the page count, with room for KDP's barcode and the Casebook Builder mark.
+5. **Upload, preview and order a proof.** KDP's Print Previewer catches layout problems; a printed proof arrives in about a week.
+6. **Correct and publish.** Fixes go back through the engine and are re-uploaded to the same title. After KDP's review, the book is usually orderable within a few days.
 
 ## Use it
 
