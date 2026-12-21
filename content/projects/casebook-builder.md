@@ -23,11 +23,11 @@ It came out of a faculty conversation about the $300–500 commercial casebook. 
 
 ## What it has produced
 
-**Torts (Tom Baker, Fall 2026).** The Project's first complete casebook was Tom Baker's *Torts: Cases and Materials*, an open-access casebook with materials from John Fabian Witt and Karen M. Tani, and the course text for his Fall 2026 Torts students. He built it with an earlier, prompt-driven version of the Casebook Builder. AI proposed the cuts to each opinion and drafted squibs with discussion questions in his voice; Baker and a team of reviewers checked and corrected the drafts. The result is an 800-page hyperlinked electronic edition under a Creative Commons license; notes drawn from Witt and Tani's openly licensed casebook are reprinted with attribution.
+**Torts (Tom Baker, Fall 2026).** The Project's first complete casebook was Tom Baker's *Torts: Cases and Materials*, an open-access casebook with materials from John Fabian Witt and Karen M. Tani, and the course text for his Fall 2026 Torts students. He built it with an earlier, prompt-driven version of the Casebook Builder. AI proposed the cuts to each opinion and drafted squibs with discussion questions in his voice; Baker and a team of reviewers checked and corrected the drafts. The result is an 800-page casebook under a Creative Commons license, published as a free hyperlinked electronic edition and as a [paperback on Amazon](https://www.amazon.com/dp/B0HG6J2MQR); notes drawn from Witt and Tani's openly licensed casebook are reprinted with attribution.
 
 **Patent Law & Policy (Polk Wagner, Spring 2027).** Polk Wagner's two-volume ***Patent Law & Policy*** is the first book built end to end with the current engine. Volume I (Patentability) and Volume II (Enforcement) run to about 850 pages and are the course text for his Spring 2027 Patent Law course. The original editorial text is licensed CC BY-NC-SA 4.0, and both volumes are available in paperback on Amazon. [LINKS: Volume I and II Amazon listings]
 
-The two books reflect different editorial choices: discussion questions or none, AI-drafted squibs or author-written notes, an electronic edition or a print paperback. The public release makes those choices settings rather than hard-wired rules, and ships both books' styles as presets.
+The two books reflect different editorial choices: discussion questions or none, AI-drafted squibs or author-written notes, reprinted notes from other open casebooks or citations only. The public release makes those choices settings rather than hard-wired rules, and ships both books' styles as presets.
 
 ## How it works
 
