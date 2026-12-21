@@ -27,6 +27,10 @@ The first version was a set of staged AI prompts, run in Claude and Codex sessio
 
 Tom Baker used it to build ***Torts: Cases and Materials***, an open-access casebook with materials from John Fabian Witt and Karen M. Tani, for his Fall 2026 Torts students. The result is an 800-page casebook under a Creative Commons license, published as a free hyperlinked electronic edition and as a print-on-demand [paperback on Amazon](https://www.amazon.com/dp/B0HG6J2MQR) through KDP. Notes drawn from Witt and Tani's openly licensed casebook are reprinted with attribution.
 
+<div class="book-covers">
+<figure><img src="/projects/torts-cover.jpg" alt="Front cover of Torts: Cases and Materials, an open-access casebook by Tom Baker, with materials from John Fabian Witt and Karen M. Tani" width="480" height="588" loading="lazy"><figcaption>Torts · Fall 2026</figcaption></figure>
+</div>
+
 ## Version 2: Patent Law & Policy (Spring 2027)
 
 The current version turns the prompts into an open-source engine, so that the guarantees that mattered most are enforced by code rather than by review alone.
