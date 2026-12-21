@@ -11,11 +11,11 @@ status: active
 github: "pennai-law/casebook-builder"
 pillar: ["build", "teach"]
 icon: "book-open"
+lede_image: "/projects/casebook-builder-icon.svg"
+lede_image_alt: "Casebook Builder icon: a shield enclosing an open book"
 aliases: ["/casebook/", "/casebook-builder/"]
 home: 5
 ---
-
-<img src="/projects/casebook-builder-icon.svg" alt="Casebook Builder icon: a shield enclosing an open book" width="96" height="96" style="float:right;margin:0 0 1rem 1.5rem">
 
 **Casebook Builder is the AI Project's tool for making casebooks with AI.** The author selects the cases and decides what students should read. AI does the production work: excerpting the opinions, checking the excerpts against the full text, drafting and reviewing, and setting the result as a book students can read on screen or buy in print.
 
