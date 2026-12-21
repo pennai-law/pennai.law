@@ -1,6 +1,6 @@
 ---
 title: "Casebook Builder"
-description: "An open-source engine that turns public-domain judicial opinions, edited by the author, into a verified, print-ready casebook. It produced the two-volume Patent Law & Policy (Spring 2027). Free for any faculty member to use."
+description: "An open-source engine that turns public-domain judicial opinions, edited by the author, into a verified, print-ready casebook. It produced Tom Baker's Torts casebook (Fall 2026, in an earlier version) and the two-volume Patent Law & Policy (Spring 2027). Free for any faculty member to use."
 date: 2026-05-09
 lastmod: 2026-12-21
 draft: false
@@ -21,11 +21,13 @@ home: 5
 
 It came out of a faculty conversation about the $300–500 commercial casebook. Assembling exactly the book a course needs has been too much work to do by hand. With an engine that does the mechanical part, and AI agents that help with research and review, one faculty member can produce a book that holds up against a commercial casebook, and give it to students at a fraction of the commercial price.
 
-## What it produced
+## What it has produced
 
-Polk Wagner's ***Patent Law & Policy*** is the first book built end to end with the engine. Volume I (Patentability) and Volume II (Enforcement) run to about 850 pages and are the course text for his Spring 2027 Patent Law course. The original editorial text is licensed CC BY-NC-SA 4.0, and both volumes are available in paperback on Amazon. [LINKS: Volume I and II Amazon listings]
+**Torts (Tom Baker, Fall 2026).** The Project's first complete casebook was Tom Baker's *Torts: Cases and Materials*, the course text for his Fall 2026 Torts students. He built it with an earlier, prompt-driven version of the Casebook Builder. AI proposed the cuts to each opinion and drafted squibs with discussion questions in his voice; Baker and student reviewers checked and corrected every unit. The result is an 800-page hyperlinked electronic edition under a Creative Commons license, which also reprints, with attribution, notes from an openly licensed torts casebook.
 
-<!-- [VERIFY with Polk before publishing] Tom Baker's Torts casebook (Fall 2026) and Ted Ruger's Legislation pilot (Spring 2027): confirm whether they used this engine or the earlier pipeline, and how to describe them. -->
+**Patent Law & Policy (Polk Wagner, Spring 2027).** Polk Wagner's two-volume ***Patent Law & Policy*** is the first book built end to end with the current engine. Volume I (Patentability) and Volume II (Enforcement) run to about 850 pages and are the course text for his Spring 2027 Patent Law course. The original editorial text is licensed CC BY-NC-SA 4.0, and both volumes are available in paperback on Amazon. [LINKS: Volume I and II Amazon listings]
+
+The two books reflect different editorial choices: discussion questions or none, AI-drafted squibs or author-written notes, an electronic edition or a print paperback. The public release makes those choices settings rather than hard-wired rules, and ships both books' styles as presets.
 
 ## How it works
 
