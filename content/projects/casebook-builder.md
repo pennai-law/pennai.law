@@ -17,8 +17,6 @@ aliases: ["/casebook/", "/casebook-builder/"]
 home: 5
 ---
 
-**Casebook Builder is the AI Project's tool for making casebooks with AI.** The author selects the cases and decides what students should read. AI does the production work: excerpting the opinions, checking the excerpts against the full text, drafting and reviewing, and setting the result as a book students can read on screen or buy in print.
-
 It came out of a faculty conversation about the $300–500 commercial casebook. Assembling exactly the book a course needs has been too much work to do by hand. With AI doing the mechanical part, one faculty member can produce a book that holds up against a commercial casebook, and give it to students at a fraction of the commercial price.
 
 The tool has been through two versions, each proved out on a real course.
