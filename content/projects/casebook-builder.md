@@ -56,7 +56,7 @@ Both books are printed on demand through Amazon Kindle Direct Publishing (KDP), 
 
 ## Use it
 
-The code is on GitHub under the MIT license: [pennai-law/casebook-builder](https://github.com/pennai-law/casebook-builder). It's a command-line tool, and the easiest way to run it is to let an AI coding agent drive it. A faculty member who has used Claude Code or a similar agent can get a first chapter built in an afternoon, and the Project is glad to help colleagues get started.
+The code is on GitHub under the MIT license: [pennai-law/casebook-builder](https://github.com/pennai-law/casebook-builder). It's a command-line tool, and the easiest way to run it is to let an AI coding agent drive it. The Project is glad to help colleagues get started.
 
 **What you need**
 
