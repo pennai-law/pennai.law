@@ -17,7 +17,7 @@ aliases: ["/casebook/", "/casebook-builder/"]
 home: 5
 ---
 
-It came out of a faculty conversation about the $300–500 commercial casebook. Assembling exactly the book a course needs has been too much work to do by hand. With AI doing the mechanical part, one faculty member can produce a book that holds up against a commercial casebook, and give it to students at a fraction of the commercial price.
+The idea for Casebook Builder came out of a faculty conversation about the $300–500 commercial casebook industry. Faculty spend hours and hours selecting reading ranges — and often adding supplemental or updated cases — from a commercial casebook, but assembling exactly the book a course needs has been too much work to do by hand. With modern AI tools doing the mechanical part, one faculty member can produce a book that works perfectly for their course, of equal or better quality than a commercial casebook, and offer it to students at a fraction of the commercial price and in many accessible formats.
 
 The tool has been through two versions, each proved out on a real course.
 
