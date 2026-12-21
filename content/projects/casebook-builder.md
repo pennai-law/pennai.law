@@ -40,6 +40,11 @@ The current version turns the prompts into an open-source engine, so that the gu
 
 Polk Wagner used it to build the two-volume ***Patent Law & Policy***, the course text for his Spring 2027 Patent Law course. Volume I (Patentability) and Volume II (Enforcement) run to about 850 pages. The original editorial text is licensed CC BY-NC-SA 4.0, and both volumes are printed on demand through Amazon for the Spring 2027 term. The same builds produce the hyperlinked digital edition and the AI-ready text edition.
 
+<div class="book-covers">
+<figure><img src="/projects/patent-law-policy-vol1-cover.jpg" alt="Front cover of Patent Law &amp; Policy, Volume I: Patentability, Spring 2027 edition" width="481" height="687" loading="lazy"><figcaption>Vol. I · Patentability</figcaption></figure>
+<figure><img src="/projects/patent-law-policy-vol2-cover.jpg" alt="Front cover of Patent Law &amp; Policy, Volume II: Enforcement, Spring 2027 edition" width="481" height="687" loading="lazy"><figcaption>Vol. II · Enforcement</figcaption></figure>
+</div>
+
 Every book carries a small credit line on its copyright page, *Created by the Penn Carey Law AI Project Casebook Builder · pennai.law/casebook*, and the Casebook Builder mark on its back cover and spine.
 
 ## From finished book to Amazon

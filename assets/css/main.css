@@ -500,3 +500,9 @@ body.search-open { overflow: hidden; }
 /* Homepage pillar cards: an icon replaces the 01/02/03 label. */
 .pillars .pillar-icon { color: var(--on-navy-head); line-height: 0; margin: 0 0 16px; }
 .pillars .pillar-icon .icon { width: 28px; height: 28px; }
+
+/* Book covers row (project pages) */
+.book-covers { display: flex; gap: 24px; margin: 28px 0 32px; flex-wrap: wrap; }
+.book-covers figure { margin: 0; width: 168px; }
+.book-covers img { display: block; width: 100%; height: auto; box-shadow: 0 1px 2px rgba(20,23,28,.18), 0 4px 12px rgba(20,23,28,.10); }
+.book-covers figcaption { margin-top: 10px; font: 500 10.5px/1.4 var(--f-mono); letter-spacing: .09em; text-transform: uppercase; color: var(--muted); }
