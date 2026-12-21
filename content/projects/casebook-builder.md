@@ -68,6 +68,13 @@ The engine itself is plain Python: it calls no AI service, and the checks that v
 
 **Where to start.** Read the [workflow guide](https://github.com/pennai-law/casebook-builder/blob/main/docs/how-a-book-gets-made.md), then build the two-case example in the repository, which takes about a minute. From there, ask the agent to set up a book for your course: you pick the cases, and it drafts the specs, fetches the opinions and builds the first chapter for you to review.
 
-## Status
+## Status and what's next
 
-Active. Version 2 is public and stable enough to build a full book. Next: a digital edition with live links to the full opinions, a simpler path for faculty who don't use the command line, and more books.
+Active. Version 2 is public and has built a complete two-volume casebook. Work under way and planned:
+
+- **Next update.** A hyperlinked electronic edition alongside the print and student PDFs, with live links to the full opinions. Reprinting of openly licensed text from other casebooks, with the license and attribution checked at build time. A currency register that records when each case was last checked and warns when a check goes stale.
+- **AI-drafted content, with checks.** Version 1 showed the value of AI-drafted squibs and discussion questions; a later version will support them in the engine. Each drafted item will record who reviewed it, tie every factual claim to quoted text the build verifies, and be disclosed in the book's colophon. Print builds will refuse unreviewed drafts.
+- **More formats.** HTML and EPUB editions for reading on the web and on e-readers.
+- **An easier start.** A simpler path for faculty who don't use the command line.
+- **A companion quiz tool.** Comprehension questions for Canvas, built as a separate tool that draws on the same verified excerpts.
+- **More books.** The Project is glad to work with colleagues building the next one.
