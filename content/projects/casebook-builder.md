@@ -8,7 +8,6 @@ cluster: "teaching-tools"
 weight: 20
 workstream: "03-teaching-tools/casebook-builder"
 status: active
-github: "pennai-law/casebook-builder"
 pillar: ["build", "teach"]
 icon: "book-open"
 lede_image: "/projects/casebook-builder-icon.svg"
@@ -37,13 +36,13 @@ The current version turns the prompts into an open-source engine, so that the gu
 - **Print-ready output.** One command builds a 7 × 10 paperback interior with the Contents, a Table of Cases, an Index and a statutory appendix, and runs the print checks.
 - **Editorial choices are settings.** Discussion questions or none, AI-drafted squibs or author-written notes, reprinted open-licensed notes or citations only: the release ships the Patent and Torts styles as presets, along with a neutral default.
 
-Polk Wagner used it to build the two-volume ***Patent Law & Policy***, the course text for his Spring 2027 Patent Law course. Volume I (Patentability) and Volume II (Enforcement) run to about 850 pages. The original editorial text is licensed CC BY-NC-SA 4.0, and both volumes are available in paperback on Amazon. [LINKS: Volume I and II Amazon listings]
+Polk Wagner used it to build the two-volume ***Patent Law & Policy***, the course text for his Spring 2027 Patent Law course. Volume I (Patentability) and Volume II (Enforcement) run to about 850 pages. The original editorial text is licensed CC BY-NC-SA 4.0, and both volumes are printed on demand through Amazon for the Spring 2027 term.
 
 Every book carries a small credit line on its copyright page, *Created by the Penn Carey Law AI Project Casebook Builder · pennai.law/casebook*, and the Casebook Builder mark on its back cover and spine.
 
 ## From finished book to Amazon
 
-Both books are printed on demand through Amazon Kindle Direct Publishing (KDP), so nothing is printed until a student orders a copy and the book can be corrected between terms. The pipeline, documented step by step in the [print guide](https://github.com/pennai-law/casebook-builder/blob/main/docs/print-and-kdp.md):
+Both books are printed on demand through Amazon Kindle Direct Publishing (KDP), so nothing is printed until a student orders a copy and the book can be corrected between terms. The pipeline, documented step by step in the tool's print guide:
 
 1. **Lock the content.** Print only from a verified build whose inputs are recorded in a content lock.
 2. **Create the paperback in KDP** and take the free ISBN.
@@ -54,7 +53,7 @@ Both books are printed on demand through Amazon Kindle Direct Publishing (KDP), 
 
 ## Use it
 
-The code is on GitHub under the MIT license: [pennai-law/casebook-builder](https://github.com/pennai-law/casebook-builder). It's a command-line tool, and the easiest way to run it is to let an AI coding agent drive it. The Project is glad to help colleagues get started.
+The code will be released on GitHub under the MIT license soon, and this page will link to it. It's a command-line tool, and the easiest way to run it is to let an AI coding agent drive it. The Project is glad to help colleagues get started.
 
 **What you need**
 
@@ -66,11 +65,11 @@ The code is on GitHub under the MIT license: [pennai-law/casebook-builder](https
 
 The engine itself is plain Python: it calls no AI service, and the checks that verify every excerpt run on your own machine. AI use is billed only through your Claude and OpenAI plans or keys.
 
-**Where to start.** Read the [workflow guide](https://github.com/pennai-law/casebook-builder/blob/main/docs/how-a-book-gets-made.md), then build the two-case example in the repository, which takes about a minute. From there, ask the agent to set up a book for your course: you pick the cases, and it drafts the specs, fetches the opinions and builds the first chapter for you to review.
+**Where to start.** Once the code is released, read its workflow guide, then build the two-case example in the repository, which takes about a minute. From there, ask the agent to set up a book for your course: you pick the cases, and it drafts the specs, fetches the opinions and builds the first chapter for you to review.
 
 ## Status and what's next
 
-Active. Version 2 is public and has built a complete two-volume casebook. Work under way and planned:
+Active. Version 2 has built a complete two-volume casebook and will be released publicly soon. Work under way and planned:
 
 - **Next update.** A hyperlinked electronic edition alongside the print and student PDFs, with live links to the full opinions. Reprinting of openly licensed text from other casebooks, with the license and attribution checked at build time. A currency register that records when each case was last checked and warns when a check goes stale.
 - **AI-drafted content, with checks.** Version 1 showed the value of AI-drafted squibs and discussion questions; a later version will support them in the engine. Each drafted item will record who reviewed it, tie every factual claim to quoted text the build verifies, and be disclosed in the book's colophon. Print builds will refuse unreviewed drafts.
