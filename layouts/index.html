@@ -43,7 +43,8 @@
         "desc" $p.Description
         "tags" $p.Params.pillar
         "status" $p.Params.status
-        "icon" $p.Params.icon) }}
+        "icon" $p.Params.icon
+        "logo" $p.Params.lede_image) }}
   {{ end }}
 
   {{ $events := (where site.RegularPages "Section" "events").ByDate.Reverse }}

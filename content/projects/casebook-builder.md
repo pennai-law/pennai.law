@@ -14,7 +14,7 @@ icon: "book-open"
 lede_image: "/projects/casebook-builder-icon.svg"
 lede_image_alt: "Casebook Builder icon: a shield enclosing an open book"
 aliases: ["/casebook/", "/casebook-builder/"]
-home: 5
+home: 1
 ---
 
 The idea for Casebook Builder came out of a faculty conversation about the $300–500 commercial casebook industry. Faculty spend hours and hours selecting reading ranges — and often adding supplemental or updated cases — from a commercial casebook, but assembling exactly the book a course needs has been too much work to do by hand. With modern AI tools doing the mechanical part, one faculty member can produce a book that works perfectly for their course, of equal or better quality than a commercial casebook, and offer it to students at a fraction of the commercial price and in many accessible formats.
