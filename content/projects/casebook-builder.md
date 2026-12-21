@@ -76,5 +76,5 @@ Active. Version 2 is public and has built a complete two-volume casebook. Work u
 - **AI-drafted content, with checks.** Version 1 showed the value of AI-drafted squibs and discussion questions; a later version will support them in the engine. Each drafted item will record who reviewed it, tie every factual claim to quoted text the build verifies, and be disclosed in the book's colophon. Print builds will refuse unreviewed drafts.
 - **More formats.** HTML and EPUB editions for reading on the web and on e-readers.
 - **An easier start.** A simpler path for faculty who don't use the command line.
-- **A companion quiz tool.** Comprehension questions for Canvas, built as a separate tool that draws on the same verified excerpts.
+- **A companion quiz tool.** Comprehension questions for Canvas, planned as a separate, related tool.
 - **More books.** The Project is glad to work with colleagues building the next one.
