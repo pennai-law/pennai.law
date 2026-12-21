@@ -11,7 +11,7 @@ status: active
 github: "pennai-law/casebook-builder"
 pillar: ["build", "teach"]
 icon: "book-open"
-aliases: ["/casebook-builder/"]
+aliases: ["/casebook/", "/casebook-builder/"]
 home: 5
 ---
 
@@ -36,7 +36,7 @@ The two books reflect different editorial choices: discussion questions or none,
 - **Two reviewers, in a loop.** In the patent book each part was reviewed independently by Claude and by Codex against written editorial rules, revised, and reviewed again until both approved.
 - **Print-ready output.** One command builds a 7 × 10 paperback interior with the Contents, a Table of Cases, an Index and a statutory appendix, and runs the print checks. The workflow guide covers the cover, ISBN and proof.
 
-Every book carries a small credit line on its copyright page, *Created by the Penn Carey Law AI Project Casebook Builder · pennai.law/casebook-builder*, and the Casebook Builder mark on its back cover and spine.
+Every book carries a small credit line on its copyright page, *Created by the Penn Carey Law AI Project Casebook Builder · pennai.law/casebook*, and the Casebook Builder mark on its back cover and spine.
 
 ## From finished book to Amazon
 
