@@ -35,9 +35,10 @@ The current version turns the prompts into an open-source engine, so that the gu
 - **Every excerpt is verified mechanically.** Before rendering, the engine checks the assembled text against the full opinion: every cut is marked, only a short list of things is removed silently, and nothing is added that the spec didn't declare. After rendering, it checks the PDF against what was supposed to print.
 - **Two reviewers, in a loop.** Each part was reviewed independently by Claude and by Codex against written editorial rules, revised, and reviewed again until both approved.
 - **Print-ready output.** One command builds a 7 × 10 paperback interior with the Contents, a Table of Cases, an Index and a statutory appendix, and runs the print checks.
+- **Digital and AI-ready editions.** A second command builds a hyperlinked PDF with bookmarks and live links from each principal case to the full opinion. The engine checks every page's text against the print interior. A third exports the book as Markdown that students can load into Claude, NotebookLM or ChatGPT, with markers that give the printed page numbers.
 - **Editorial choices are settings.** Discussion questions or none, AI-drafted squibs or author-written notes, reprinted open-licensed notes or citations only: the release ships the Patent and Torts styles as presets, along with a neutral default.
 
-Polk Wagner used it to build the two-volume ***Patent Law & Policy***, the course text for his Spring 2027 Patent Law course. Volume I (Patentability) and Volume II (Enforcement) run to about 850 pages. The original editorial text is licensed CC BY-NC-SA 4.0, and both volumes are printed on demand through Amazon for the Spring 2027 term.
+Polk Wagner used it to build the two-volume ***Patent Law & Policy***, the course text for his Spring 2027 Patent Law course. Volume I (Patentability) and Volume II (Enforcement) run to about 850 pages. The original editorial text is licensed CC BY-NC-SA 4.0, and both volumes are printed on demand through Amazon for the Spring 2027 term. The same builds produce the hyperlinked digital edition and the AI-ready text edition.
 
 Every book carries a small credit line on its copyright page, *Created by the Penn Carey Law AI Project Casebook Builder · pennai.law/casebook*, and the Casebook Builder mark on its back cover and spine.
 
@@ -70,9 +71,9 @@ The engine itself is plain Python: it calls no AI service, and the checks that v
 
 ## Status and what's next
 
-Active. Version 2 is public on GitHub as release 1.0 and has built a complete two-volume casebook. Work under way and planned:
+Active. Version 2 is public on GitHub as release 1.1 and has built a complete two-volume casebook. Release 1.1 added the hyperlinked digital edition and the AI-ready text edition. Work under way and planned:
 
-- **Next update.** A hyperlinked electronic edition alongside the print and student PDFs, with live links to the full opinions. Reprinting of openly licensed text from other casebooks, with the license and attribution checked at build time. A currency register that records when each case was last checked and warns when a check goes stale.
+- **Next update.** Reprinting of openly licensed text from other casebooks, with the license and attribution checked at build time. A currency register that records when each case was last checked and warns when a check goes stale.
 - **AI-drafted content, with checks.** Version 1 showed the value of AI-drafted squibs and discussion questions; a later version will support them in the engine. Each drafted item will record who reviewed it, tie every factual claim to quoted text the build verifies, and be disclosed in the book's colophon. Print builds will refuse unreviewed drafts.
 - **More formats.** HTML and EPUB editions for reading on the web and on e-readers.
 - **An easier start.** A simpler path for faculty who don't use the command line.
