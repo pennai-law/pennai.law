@@ -15,7 +15,7 @@ aliases: ["/casebook-builder/"]
 home: 5
 ---
 
-<img src="/projects/casebook-builder-icon.svg" alt="Casebook Builder icon: an open book" width="96" height="96" style="float:right;margin:0 0 1rem 1.5rem">
+<img src="/projects/casebook-builder-icon.svg" alt="Casebook Builder icon: a shield enclosing an open book" width="96" height="96" style="float:right;margin:0 0 1rem 1.5rem">
 
 **Casebook Builder turns a faculty member's edits of public-domain opinions into a finished casebook: a verified PDF for students and a print-ready paperback.** The author decides which cases go in, where each one is cut, and what the notes say. The engine assembles the book, checks every excerpt against the full opinion, and refuses to print anything it can't verify.
 
