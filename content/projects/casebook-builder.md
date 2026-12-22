@@ -2,7 +2,7 @@
 title: "Casebook Builder"
 description: "An open-source tool for building a casebook with AI. The author selects the cases and decides what students should read; AI edits the opinions, checks every excerpt against the full text, and produces a print-ready book. Version 1 built Tom Baker's Torts casebook (Fall 2026); version 2 built the two-volume Patent Law & Policy (Spring 2027). Free for any faculty member to use."
 date: 2026-05-09
-lastmod: 2026-12-21
+lastmod: 2026-12-22
 draft: false
 cluster: "teaching-tools"
 weight: 20
@@ -48,6 +48,12 @@ Polk Wagner used it to build the two-volume ***Patent Law & Policy***, the cours
 <figure><img src="/projects/patent-law-policy-vol1-cover.jpg" alt="Front cover of Patent Law &amp; Policy, Volume I: Patentability, Spring 2027 edition" width="481" height="687" loading="lazy"><figcaption>Vol. I · Patentability</figcaption></figure>
 <figure><img src="/projects/patent-law-policy-vol2-cover.jpg" alt="Front cover of Patent Law &amp; Policy, Volume II: Enforcement, Spring 2027 edition" width="481" height="687" loading="lazy"><figcaption>Vol. II · Enforcement</figcaption></figure>
 </div>
+
+**Download the Spring 2027 editions (free)**
+
+- [Volume I — Patentability (digital PDF)](/casebooks/patent-law-and-policy/spring-2027/patent-law-and-policy-volume-i-digital.pdf)
+- [Volume II — Enforcement (digital PDF)](/casebooks/patent-law-and-policy/spring-2027/patent-law-and-policy-volume-ii-digital.pdf)
+- [AI-ready edition, both volumes (ZIP)](/casebooks/patent-law-and-policy/spring-2027/patent-law-and-policy-ai-ready.zip), including full-volume Markdown files, individual readings and printed page references.
 
 Every book carries a small credit line on its copyright page, *Created by the Penn Carey Law AI Project Casebook Builder · pennai.law/casebook*, and the Casebook Builder mark on its back cover and spine.
 
